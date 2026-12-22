@@ -1,0 +1,309 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1817.0" viewBox="0 0 1560 1817.0" role="img" aria-labelledby="title desc">
+<title id="title">School choices, 2026</title>
+<desc id="desc">Nodes with counts below 3 applicants and ribbons below 10% of their source box count are hidden; node totals may exceed visible ribbons. Ribbons aggregate counts for adjacent school pairs in each transition. The two transitions are regrouped independently, so ribbon positions do not trace individual paths across the middle school. Exact three-school paths remain in the CSV. Gray ribbons indicate a higher observed admission-proxy threshold at the next choice when both thresholds are known; this color does not imply a safer choice.</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="40" y="34" font-family="sans-serif" font-size="24" font-weight="bold" fill="#172536">School choices — 2026</text>
+<text x="40" y="61" font-family="sans-serif" font-size="14" fill="#37495a">Nodes below 3 applicants and ribbons below 10% of source box are hidden; node totals may exceed visible ribbons. Adjacent-pair transitions are regrouped independently.</text>
+<text x="40" y="86" font-family="sans-serif" font-size="14" fill="#37495a">All candidates · same-year JPZ proxy (n=1,199)</text>
+<text x="40" y="111" font-family="sans-serif" font-size="14" fill="#37495a">Gray: higher observed threshold at next choice. Color does not imply a safer choice.</text>
+<text x="40" y="140" font-family="sans-serif" font-size="20" font-weight="bold" fill="#172536">1st listed</text>
+<text x="640" y="140" font-family="sans-serif" font-size="20" font-weight="bold" fill="#172536">2nd listed</text>
+<text x="1240" y="140" font-family="sans-serif" font-size="20" font-weight="bold" fill="#172536">3rd listed</text>
+<path d="M 320 190.930 C 480.0 190.930 480.0 1193.481 640 1193.481 L 640 1197.735 C 480.0 1197.735 480.0 195.183 320 195.183 Z" fill="#3976b9" fill-opacity="0.62"><title>1st listed → 2nd listed: AKADEMIA → Outside Brno K/81: 6 applicants</title></path>
+<path d="M 320 195.183 C 480.0 195.183 480.0 1639.116 640 1639.116 L 640 1647.623 C 480.0 1647.623 480.0 203.690 320 203.690 Z" fill="#3976b9" fill-opacity="0.62"><title>1st listed → 2nd listed: AKADEMIA → No choice: 12 applicants</title></path>
+<path d="M 320 261.000 C 480.0 261.000 480.0 506.113 640 506.113 L 640 552.902 C 480.0 552.902 480.0 307.789 320 307.789 Z" fill="#777777" fill-opacity="0.62"><title>1st listed → 2nd listed: Bigy → Cyrilometodějské: 66 applicants; observed thresholds: 69 → 71</title></path>
+<path d="M 320 307.789 C 480.0 307.789 480.0 775.015 640 775.015 L 640 786.358 C 480.0 786.358 480.0 319.132 320 319.132 Z" fill="#cb6342" fill-opacity="0.62"><title>1st listed → 2nd listed: Bigy → Jaroška: 16 applicants; observed thresholds: 69 → 69</title></path>
+<path d="M 320 401.794 C 480.0 401.794 480.0 261.000 640 261.000 L 640 275.178 C 480.0 275.178 480.0 415.972 320 415.972 Z" fill="#32866d" fill-opacity="0.62"><title>1st listed → 2nd listed: Bystrc → Bigy: 20 applicants; observed thresholds: 72 → 69</title></path>
+<path d="M 320 415.972 C 480.0 415.972 480.0 786.358 640 786.358 L 640 802.663 C 480.0 802.663 480.0 432.278 320 432.278 Z" fill="#32866d" fill-opacity="0.62"><title>1st listed → 2nd listed: Bystrc → Jaroška: 23 applicants; observed thresholds: 72 → 69</title></path>
+<path d="M 320 432.278 C 480.0 432.278 480.0 975.359 640 975.359 L 640 994.500 C 480.0 994.500 480.0 451.419 320 451.419 Z" fill="#777777" fill-opacity="0.62"><title>1st listed → 2nd listed: Bystrc → Lerch: 27 applicants; observed thresholds: 72 → 78</title></path>
+<path d="M 320 451.419 C 480.0 451.419 480.0 1506.120 640 1506.120 L 640 1525.970 C 480.0 1525.970 480.0 471.269 320 471.269 Z" fill="#777777" fill-opacity="0.62"><title>1st listed → 2nd listed: Bystrc → Řečkovice: 28 applicants; observed thresholds: 72 → 74</title></path>
+<path d="M 320 471.269 C 480.0 471.269 480.0 1647.623 640 1647.623 L 640 1662.510 C 480.0 1662.510 480.0 486.156 320 486.156 Z" fill="#32866d" fill-opacity="0.62"><title>1st listed → 2nd listed: Bystrc → No choice: 21 applicants</title></path>
+<path d="M 320 544.715 C 480.0 544.715 480.0 275.178 640 275.178 L 640 317.714 C 480.0 317.714 480.0 587.250 320 587.250 Z" fill="#9163a9" fill-opacity="0.62"><title>1st listed → 2nd listed: Cyrilometodějské → Bigy: 60 applicants; observed thresholds: 71 → 69</title></path>
+<path d="M 320 655.025 C 480.0 655.025 480.0 398.249 640 398.249 L 640 409.592 C 480.0 409.592 480.0 666.368 320 666.368 Z" fill="#777777" fill-opacity="0.62"><title>1st listed → 2nd listed: EKO → Bystrc: 16 applicants; observed thresholds: 67 → 72</title></path>
+<path d="M 320 666.368 C 480.0 666.368 480.0 802.663 640 802.663 L 640 809.043 C 480.0 809.043 480.0 672.748 320 672.748 Z" fill="#777777" fill-opacity="0.62"><title>1st listed → 2nd listed: EKO → Jaroška: 9 applicants; observed thresholds: 67 → 69</title></path>
+<path d="M 320 672.748 C 480.0 672.748 480.0 994.500 640 994.500 L 640 1000.880 C 480.0 1000.880 480.0 679.128 320 679.128 Z" fill="#777777" fill-opacity="0.62"><title>1st listed → 2nd listed: EKO → Lerch: 9 applicants; observed thresholds: 67 → 78</title></path>
+<path d="M 320 679.128 C 480.0 679.128 480.0 1662.510 640 1662.510 L 640 1671.726 C 480.0 1671.726 480.0 688.344 320 688.344 Z" fill="#b48628" fill-opacity="0.62"><title>1st listed → 2nd listed: EKO → No choice: 13 applicants</title></path>
+<path d="M 320 771.884 C 480.0 771.884 480.0 193.765 640 193.765 L 640 196.601 C 480.0 196.601 480.0 774.720 320 774.720 Z" fill="#4e8d9f" fill-opacity="0.62"><title>1st listed → 2nd listed: Globe → AKADEMIA: 4 applicants</title></path>
+<path d="M 320 774.720 C 480.0 774.720 480.0 1116.676 640 1116.676 L 640 1117.385 C 480.0 1117.385 480.0 775.429 320 775.429 Z" fill="#4e8d9f" fill-opacity="0.62"><title>1st listed → 2nd listed: Globe → Moravské: 1 applicants</title></path>
+<path d="M 320 834.157 C 480.0 834.157 480.0 809.043 640 809.043 L 640 837.400 C 480.0 837.400 480.0 862.514 320 862.514 Z" fill="#bd6480" fill-opacity="0.62"><title>1st listed → 2nd listed: Jaroška → Jaroška: 40 applicants; observed thresholds: 69 → 69</title></path>
+<path d="M 320 862.514 C 480.0 862.514 480.0 1000.880 640 1000.880 L 640 1033.490 C 480.0 1033.490 480.0 895.124 320 895.124 Z" fill="#777777" fill-opacity="0.62"><title>1st listed → 2nd listed: Jaroška → Lerch: 46 applicants; observed thresholds: 69 → 78</title></path>
+<path d="M 320 895.124 C 480.0 895.124 480.0 1197.735 640 1197.735 L 640 1211.913 C 480.0 1211.913 480.0 909.303 320 909.303 Z" fill="#bd6480" fill-opacity="0.62"><title>1st listed → 2nd listed: Jaroška → Outside Brno K/81: 20 applicants</title></path>
+<path d="M 320 909.303 C 480.0 909.303 480.0 1525.970 640 1525.970 L 640 1551.491 C 480.0 1551.491 480.0 934.824 320 934.824 Z" fill="#777777" fill-opacity="0.62"><title>1st listed → 2nd listed: Jaroška → Řečkovice: 36 applicants; observed thresholds: 69 → 74</title></path>
+<path d="M 320 1010.397 C 480.0 1010.397 480.0 317.714 640 317.714 L 640 332.601 C 480.0 332.601 480.0 1025.284 320 1025.284 Z" fill="#71873e" fill-opacity="0.62"><title>1st listed → 2nd listed: Lerch → Bigy: 21 applicants; observed thresholds: 78 → 69</title></path>
+<path d="M 320 1025.284 C 480.0 1025.284 480.0 409.592 640 409.592 L 640 431.569 C 480.0 431.569 480.0 1047.261 320 1047.261 Z" fill="#71873e" fill-opacity="0.62"><title>1st listed → 2nd listed: Lerch → Bystrc: 31 applicants; observed thresholds: 78 → 72</title></path>
+<path d="M 320 1047.261 C 480.0 1047.261 480.0 837.400 640 837.400 L 640 881.354 C 480.0 881.354 480.0 1091.214 320 1091.214 Z" fill="#71873e" fill-opacity="0.62"><title>1st listed → 2nd listed: Lerch → Jaroška: 62 applicants; observed thresholds: 78 → 69</title></path>
+<path d="M 320 1091.214 C 480.0 1091.214 480.0 1551.491 640 1551.491 L 640 1574.177 C 480.0 1574.177 480.0 1113.900 320 1113.900 Z" fill="#71873e" fill-opacity="0.62"><title>1st listed → 2nd listed: Lerch → Řečkovice: 32 applicants; observed thresholds: 78 → 74</title></path>
+<path d="M 320 1199.567 C 480.0 1199.567 480.0 196.601 640 196.601 L 640 198.728 C 480.0 198.728 480.0 1201.693 320 1201.693 Z" fill="#796fbd" fill-opacity="0.62"><title>1st listed → 2nd listed: Moravské → AKADEMIA: 3 applicants; observed thresholds: 60 → 54</title></path>
+<path d="M 320 1201.693 C 480.0 1201.693 480.0 616.273 640 616.273 L 640 619.109 C 480.0 619.109 480.0 1204.529 320 1204.529 Z" fill="#777777" fill-opacity="0.62"><title>1st listed → 2nd listed: Moravské → EKO: 4 applicants; observed thresholds: 60 → 67</title></path>
+<path d="M 320 1204.529 C 480.0 1204.529 480.0 881.354 640 881.354 L 640 885.607 C 480.0 885.607 480.0 1208.783 320 1208.783 Z" fill="#777777" fill-opacity="0.62"><title>1st listed → 2nd listed: Moravské → Jaroška: 6 applicants; observed thresholds: 60 → 69</title></path>
+<path d="M 320 1208.783 C 480.0 1208.783 480.0 1574.177 640 1574.177 L 640 1577.721 C 480.0 1577.721 480.0 1212.327 320 1212.327 Z" fill="#777777" fill-opacity="0.62"><title>1st listed → 2nd listed: Moravské → Řečkovice: 5 applicants; observed thresholds: 60 → 74</title></path>
+<path d="M 320 1212.327 C 480.0 1212.327 480.0 1671.726 640 1671.726 L 640 1675.271 C 480.0 1675.271 480.0 1215.872 320 1215.872 Z" fill="#796fbd" fill-opacity="0.62"><title>1st listed → 2nd listed: Moravské → No choice: 5 applicants</title></path>
+<path d="M 320 1274.060 C 480.0 1274.060 480.0 619.109 640 619.109 L 640 624.071 C 480.0 624.071 480.0 1279.022 320 1279.022 Z" fill="#777777" fill-opacity="0.62"><title>1st listed → 2nd listed: P. Křížkovského → EKO: 7 applicants; observed thresholds: 59 → 67</title></path>
+<path d="M 320 1279.022 C 480.0 1279.022 480.0 1577.721 640 1577.721 L 640 1584.102 C 480.0 1584.102 480.0 1285.402 320 1285.402 Z" fill="#777777" fill-opacity="0.62"><title>1st listed → 2nd listed: P. Křížkovského → Řečkovice: 9 applicants; observed thresholds: 59 → 74</title></path>
+<path d="M 320 1285.402 C 480.0 1285.402 480.0 1675.271 640 1675.271 L 640 1685.905 C 480.0 1685.905 480.0 1296.036 320 1296.036 Z" fill="#bd7840" fill-opacity="0.62"><title>1st listed → 2nd listed: P. Křížkovského → No choice: 15 applicants</title></path>
+<path d="M 320 1353.346 C 480.0 1353.346 480.0 431.569 640 431.569 L 640 449.292 C 480.0 449.292 480.0 1371.069 320 1371.069 Z" fill="#398b88" fill-opacity="0.62"><title>1st listed → 2nd listed: Řečkovice → Bystrc: 25 applicants; observed thresholds: 74 → 72</title></path>
+<path d="M 320 1371.069 C 480.0 1371.069 480.0 885.607 640 885.607 L 640 931.687 C 480.0 931.687 480.0 1417.149 320 1417.149 Z" fill="#398b88" fill-opacity="0.62"><title>1st listed → 2nd listed: Řečkovice → Jaroška: 65 applicants; observed thresholds: 74 → 69</title></path>
+<path d="M 320 1417.149 C 480.0 1417.149 480.0 1033.490 640 1033.490 L 640 1058.303 C 480.0 1058.303 480.0 1441.962 320 1441.962 Z" fill="#777777" fill-opacity="0.62"><title>1st listed → 2nd listed: Řečkovice → Lerch: 35 applicants; observed thresholds: 74 → 78</title></path>
+<path d="M 320 1441.962 C 480.0 1441.962 480.0 1685.905 640 1685.905 L 640 1703.628 C 480.0 1703.628 480.0 1459.685 320 1459.685 Z" fill="#398b88" fill-opacity="0.62"><title>1st listed → 2nd listed: Řečkovice → No choice: 25 applicants</title></path>
+<path d="M 920 193.765 C 1080.0 193.765 1080.0 344.000 1240 344.000 L 1240 345.418 C 1080.0 345.418 1080.0 195.183 920 195.183 Z" fill="#777777" fill-opacity="0.62"><title>2nd listed → 3rd listed: AKADEMIA → Bystrc: 2 applicants; observed thresholds: 54 → 72</title></path>
+<path d="M 920 195.183 C 1080.0 195.183 1080.0 563.087 1240 563.087 L 1240 565.923 C 1080.0 565.923 1080.0 198.019 920 198.019 Z" fill="#777777" fill-opacity="0.62"><title>2nd listed → 3rd listed: AKADEMIA → EKO: 4 applicants; observed thresholds: 54 → 67</title></path>
+<path d="M 920 198.019 C 1080.0 198.019 1080.0 657.784 1240 657.784 L 1240 659.202 C 1080.0 659.202 1080.0 199.437 920 199.437 Z" fill="#3976b9" fill-opacity="0.62"><title>2nd listed → 3rd listed: AKADEMIA → Globe: 2 applicants</title></path>
+<path d="M 920 199.437 C 1080.0 199.437 1080.0 1095.650 1240 1095.650 L 1240 1097.776 C 1080.0 1097.776 1080.0 201.563 920 201.563 Z" fill="#3976b9" fill-opacity="0.62"><title>2nd listed → 3rd listed: AKADEMIA → Outside Brno K/81: 3 applicants</title></path>
+<path d="M 920 201.563 C 1080.0 201.563 1080.0 1547.665 1240 1547.665 L 1240 1550.500 C 1080.0 1550.500 1080.0 204.399 920 204.399 Z" fill="#3976b9" fill-opacity="0.62"><title>2nd listed → 3rd listed: AKADEMIA → No choice: 4 applicants</title></path>
+<path d="M 920 261.000 C 1080.0 261.000 1080.0 469.942 1240 469.942 L 1240 481.284 C 1080.0 481.284 1080.0 272.343 920 272.343 Z" fill="#777777" fill-opacity="0.62"><title>2nd listed → 3rd listed: Bigy → Cyrilometodějské: 16 applicants; observed thresholds: 69 → 71</title></path>
+<path d="M 920 272.343 C 1080.0 272.343 1080.0 720.057 1240 720.057 L 1240 733.526 C 1080.0 733.526 1080.0 285.812 920 285.812 Z" fill="#cb6342" fill-opacity="0.62"><title>2nd listed → 3rd listed: Bigy → Jaroška: 19 applicants; observed thresholds: 69 → 69</title></path>
+<path d="M 920 285.812 C 1080.0 285.812 1080.0 988.884 1240 988.884 L 1240 1003.771 C 1080.0 1003.771 1080.0 300.700 920 300.700 Z" fill="#cb6342" fill-opacity="0.62"><title>2nd listed → 3rd listed: Bigy → Moravské: 21 applicants; observed thresholds: 69 → 60</title></path>
+<path d="M 920 300.700 C 1080.0 300.700 1080.0 1097.776 1240 1097.776 L 1240 1108.410 C 1080.0 1108.410 1080.0 311.334 920 311.334 Z" fill="#cb6342" fill-opacity="0.62"><title>2nd listed → 3rd listed: Bigy → Outside Brno K/81: 15 applicants</title></path>
+<path d="M 920 311.334 C 1080.0 311.334 1080.0 1424.594 1240 1424.594 L 1240 1440.899 C 1080.0 1440.899 1080.0 327.639 920 327.639 Z" fill="#777777" fill-opacity="0.62"><title>2nd listed → 3rd listed: Bigy → Řečkovice: 23 applicants; observed thresholds: 69 → 74</title></path>
+<path d="M 920 327.639 C 1080.0 327.639 1080.0 1550.500 1240 1550.500 L 1240 1566.097 C 1080.0 1566.097 1080.0 343.235 920 343.235 Z" fill="#cb6342" fill-opacity="0.62"><title>2nd listed → 3rd listed: Bigy → No choice: 22 applicants</title></path>
+<path d="M 920 398.249 C 1080.0 398.249 1080.0 733.526 1240 733.526 L 1240 750.540 C 1080.0 750.540 1080.0 415.264 920 415.264 Z" fill="#32866d" fill-opacity="0.62"><title>2nd listed → 3rd listed: Bystrc → Jaroška: 24 applicants; observed thresholds: 72 → 69</title></path>
+<path d="M 920 415.264 C 1080.0 415.264 1080.0 1440.899 1240 1440.899 L 1240 1452.951 C 1080.0 1452.951 1080.0 427.315 920 427.315 Z" fill="#777777" fill-opacity="0.62"><title>2nd listed → 3rd listed: Bystrc → Řečkovice: 17 applicants; observed thresholds: 72 → 74</title></path>
+<path d="M 920 427.315 C 1080.0 427.315 1080.0 1566.097 1240 1566.097 L 1240 1578.857 C 1080.0 1578.857 1080.0 440.076 920 440.076 Z" fill="#32866d" fill-opacity="0.62"><title>2nd listed → 3rd listed: Bystrc → No choice: 18 applicants</title></path>
+<path d="M 920 506.113 C 1080.0 506.113 1080.0 750.540 1240 750.540 L 1240 760.465 C 1080.0 760.465 1080.0 516.038 920 516.038 Z" fill="#9163a9" fill-opacity="0.62"><title>2nd listed → 3rd listed: Cyrilometodějské → Jaroška: 14 applicants; observed thresholds: 71 → 69</title></path>
+<path d="M 920 516.038 C 1080.0 516.038 1080.0 878.574 1240 878.574 L 1240 885.663 C 1080.0 885.663 1080.0 523.128 920 523.128 Z" fill="#777777" fill-opacity="0.62"><title>2nd listed → 3rd listed: Cyrilometodějské → Lerch: 10 applicants; observed thresholds: 71 → 78</title></path>
+<path d="M 920 523.128 C 1080.0 523.128 1080.0 1108.410 1240 1108.410 L 1240 1119.044 C 1080.0 1119.044 1080.0 533.761 920 533.761 Z" fill="#9163a9" fill-opacity="0.62"><title>2nd listed → 3rd listed: Cyrilometodějské → Outside Brno K/81: 15 applicants</title></path>
+<path d="M 920 533.761 C 1080.0 533.761 1080.0 1452.951 1240 1452.951 L 1240 1462.167 C 1080.0 1462.167 1080.0 542.977 920 542.977 Z" fill="#777777" fill-opacity="0.62"><title>2nd listed → 3rd listed: Cyrilometodějské → Řečkovice: 13 applicants; observed thresholds: 71 → 74</title></path>
+<path d="M 920 542.977 C 1080.0 542.977 1080.0 1578.857 1240 1578.857 L 1240 1586.656 C 1080.0 1586.656 1080.0 550.776 920 550.776 Z" fill="#9163a9" fill-opacity="0.62"><title>2nd listed → 3rd listed: Cyrilometodějské → No choice: 11 applicants</title></path>
+<path d="M 920 616.273 C 1080.0 616.273 1080.0 345.418 1240 345.418 L 1240 351.089 C 1080.0 351.089 1080.0 621.945 920 621.945 Z" fill="#777777" fill-opacity="0.62"><title>2nd listed → 3rd listed: EKO → Bystrc: 8 applicants; observed thresholds: 67 → 72</title></path>
+<path d="M 920 621.945 C 1080.0 621.945 1080.0 760.465 1240 760.465 L 1240 764.719 C 1080.0 764.719 1080.0 626.198 920 626.198 Z" fill="#777777" fill-opacity="0.62"><title>2nd listed → 3rd listed: EKO → Jaroška: 6 applicants; observed thresholds: 67 → 69</title></path>
+<path d="M 920 626.198 C 1080.0 626.198 1080.0 1003.771 1240 1003.771 L 1240 1010.861 C 1080.0 1010.861 1080.0 633.287 920 633.287 Z" fill="#b48628" fill-opacity="0.62"><title>2nd listed → 3rd listed: EKO → Moravské: 10 applicants; observed thresholds: 67 → 60</title></path>
+<path d="M 920 712.743 C 1080.0 712.743 1080.0 192.702 1240 192.702 L 1240 193.411 C 1080.0 193.411 1080.0 713.452 920 713.452 Z" fill="#4e8d9f" fill-opacity="0.62"><title>2nd listed → 3rd listed: Globe → AKADEMIA: 1 applicants</title></path>
+<path d="M 920 713.452 C 1080.0 713.452 1080.0 1010.861 1240 1010.861 L 1240 1011.570 C 1080.0 1011.570 1080.0 714.161 920 714.161 Z" fill="#4e8d9f" fill-opacity="0.62"><title>2nd listed → 3rd listed: Globe → Moravské: 1 applicants</title></path>
+<path d="M 920 714.161 C 1080.0 714.161 1080.0 1586.656 1240 1586.656 L 1240 1588.782 C 1080.0 1588.782 1080.0 716.287 920 716.287 Z" fill="#4e8d9f" fill-opacity="0.62"><title>2nd listed → 3rd listed: Globe → No choice: 3 applicants</title></path>
+<path d="M 920 775.015 C 1080.0 775.015 1080.0 351.089 1240 351.089 L 1240 368.103 C 1080.0 368.103 1080.0 792.029 920 792.029 Z" fill="#777777" fill-opacity="0.62"><title>2nd listed → 3rd listed: Jaroška → Bystrc: 24 applicants; observed thresholds: 69 → 72</title></path>
+<path d="M 920 792.029 C 1080.0 792.029 1080.0 764.719 1240 764.719 L 1240 788.113 C 1080.0 788.113 1080.0 815.424 920 815.424 Z" fill="#bd6480" fill-opacity="0.62"><title>2nd listed → 3rd listed: Jaroška → Jaroška: 33 applicants; observed thresholds: 69 → 69</title></path>
+<path d="M 920 815.424 C 1080.0 815.424 1080.0 885.663 1240 885.663 L 1240 913.311 C 1080.0 913.311 1080.0 843.072 920 843.072 Z" fill="#777777" fill-opacity="0.62"><title>2nd listed → 3rd listed: Jaroška → Lerch: 39 applicants; observed thresholds: 69 → 78</title></path>
+<path d="M 920 843.072 C 1080.0 843.072 1080.0 1119.044 1240 1119.044 L 1240 1135.349 C 1080.0 1135.349 1080.0 859.377 920 859.377 Z" fill="#bd6480" fill-opacity="0.62"><title>2nd listed → 3rd listed: Jaroška → Outside Brno K/81: 23 applicants</title></path>
+<path d="M 920 859.377 C 1080.0 859.377 1080.0 1462.167 1240 1462.167 L 1240 1481.308 C 1080.0 1481.308 1080.0 878.518 920 878.518 Z" fill="#777777" fill-opacity="0.62"><title>2nd listed → 3rd listed: Jaroška → Řečkovice: 27 applicants; observed thresholds: 69 → 74</title></path>
+<path d="M 920 878.518 C 1080.0 878.518 1080.0 1588.782 1240 1588.782 L 1240 1605.088 C 1080.0 1605.088 1080.0 894.823 920 894.823 Z" fill="#bd6480" fill-opacity="0.62"><title>2nd listed → 3rd listed: Jaroška → No choice: 23 applicants</title></path>
+<path d="M 920 975.359 C 1080.0 975.359 1080.0 368.103 1240 368.103 L 1240 382.282 C 1080.0 382.282 1080.0 989.537 920 989.537 Z" fill="#71873e" fill-opacity="0.62"><title>2nd listed → 3rd listed: Lerch → Bystrc: 20 applicants; observed thresholds: 78 → 72</title></path>
+<path d="M 920 989.537 C 1080.0 989.537 1080.0 788.113 1240 788.113 L 1240 809.381 C 1080.0 809.381 1080.0 1010.805 920 1010.805 Z" fill="#71873e" fill-opacity="0.62"><title>2nd listed → 3rd listed: Lerch → Jaroška: 30 applicants; observed thresholds: 78 → 69</title></path>
+<path d="M 920 1010.805 C 1080.0 1010.805 1080.0 1011.570 1240 1011.570 L 1240 1021.495 C 1080.0 1021.495 1080.0 1020.730 920 1020.730 Z" fill="#71873e" fill-opacity="0.62"><title>2nd listed → 3rd listed: Lerch → Moravské: 14 applicants; observed thresholds: 78 → 60</title></path>
+<path d="M 920 1020.730 C 1080.0 1020.730 1080.0 1481.308 1240 1481.308 L 1240 1497.613 C 1080.0 1497.613 1080.0 1037.035 920 1037.035 Z" fill="#71873e" fill-opacity="0.62"><title>2nd listed → 3rd listed: Lerch → Řečkovice: 23 applicants; observed thresholds: 78 → 74</title></path>
+<path d="M 920 1037.035 C 1080.0 1037.035 1080.0 1605.088 1240 1605.088 L 1240 1623.520 C 1080.0 1623.520 1080.0 1055.467 920 1055.467 Z" fill="#71873e" fill-opacity="0.62"><title>2nd listed → 3rd listed: Lerch → No choice: 26 applicants</title></path>
+<path d="M 920 1116.676 C 1080.0 1116.676 1080.0 565.923 1240 565.923 L 1240 569.467 C 1080.0 569.467 1080.0 1120.221 920 1120.221 Z" fill="#777777" fill-opacity="0.62"><title>2nd listed → 3rd listed: Moravské → EKO: 5 applicants; observed thresholds: 60 → 67</title></path>
+<path d="M 920 1120.221 C 1080.0 1120.221 1080.0 809.381 1240 809.381 L 1240 815.053 C 1080.0 815.053 1080.0 1125.892 920 1125.892 Z" fill="#777777" fill-opacity="0.62"><title>2nd listed → 3rd listed: Moravské → Jaroška: 8 applicants; observed thresholds: 60 → 69</title></path>
+<path d="M 920 1125.892 C 1080.0 1125.892 1080.0 913.311 1240 913.311 L 1240 916.856 C 1080.0 916.856 1080.0 1129.437 920 1129.437 Z" fill="#777777" fill-opacity="0.62"><title>2nd listed → 3rd listed: Moravské → Lerch: 5 applicants; observed thresholds: 60 → 78</title></path>
+<path d="M 920 1129.437 C 1080.0 1129.437 1080.0 1332.460 1240 1332.460 L 1240 1338.131 C 1080.0 1338.131 1080.0 1135.108 920 1135.108 Z" fill="#796fbd" fill-opacity="0.62"><title>2nd listed → 3rd listed: Moravské → Shared PORG (campus unknown): 8 applicants</title></path>
+<path d="M 920 1135.108 C 1080.0 1135.108 1080.0 1497.613 1240 1497.613 L 1240 1501.867 C 1080.0 1501.867 1080.0 1139.362 920 1139.362 Z" fill="#777777" fill-opacity="0.62"><title>2nd listed → 3rd listed: Moravské → Řečkovice: 6 applicants; observed thresholds: 60 → 74</title></path>
+<path d="M 920 1193.481 C 1080.0 1193.481 1080.0 1135.349 1240 1135.349 L 1240 1150.946 C 1080.0 1150.946 1080.0 1209.078 920 1209.078 Z" fill="#398b88" fill-opacity="0.62"><title>2nd listed → 3rd listed: Outside Brno K/81 → Outside Brno K/81: 22 applicants</title></path>
+<path d="M 920 1209.078 C 1080.0 1209.078 1080.0 1623.520 1240 1623.520 L 1240 1639.116 C 1080.0 1639.116 1080.0 1224.674 920 1224.674 Z" fill="#398b88" fill-opacity="0.62"><title>2nd listed → 3rd listed: Outside Brno K/81 → No choice: 22 applicants</title></path>
+<path d="M 920 1314.949 C 1080.0 1314.949 1080.0 916.856 1240 916.856 L 1240 918.982 C 1080.0 918.982 1080.0 1317.075 920 1317.075 Z" fill="#777777" fill-opacity="0.62"><title>2nd listed → 3rd listed: P. Křížkovského → Lerch: 3 applicants; observed thresholds: 59 → 78</title></path>
+<path d="M 920 1317.075 C 1080.0 1317.075 1080.0 1021.495 1240 1021.495 L 1240 1024.330 C 1080.0 1024.330 1080.0 1319.911 920 1319.911 Z" fill="#777777" fill-opacity="0.62"><title>2nd listed → 3rd listed: P. Křížkovského → Moravské: 4 applicants; observed thresholds: 59 → 60</title></path>
+<path d="M 920 1319.911 C 1080.0 1319.911 1080.0 1150.946 1240 1150.946 L 1240 1153.073 C 1080.0 1153.073 1080.0 1322.038 920 1322.038 Z" fill="#a96365" fill-opacity="0.62"><title>2nd listed → 3rd listed: P. Křížkovského → Outside Brno K/81: 3 applicants</title></path>
+<path d="M 920 1322.038 C 1080.0 1322.038 1080.0 1639.116 1240 1639.116 L 1240 1642.661 C 1080.0 1642.661 1080.0 1325.583 920 1325.583 Z" fill="#a96365" fill-opacity="0.62"><title>2nd listed → 3rd listed: P. Křížkovského → No choice: 5 applicants</title></path>
+<path d="M 920 1415.759 C 1080.0 1415.759 1080.0 1024.330 1240 1024.330 L 1240 1028.584 C 1080.0 1028.584 1080.0 1420.012 920 1420.012 Z" fill="#3976b9" fill-opacity="0.62"><title>2nd listed → 3rd listed: Shared PORG (campus unknown) → Moravské: 6 applicants</title></path>
+<path d="M 920 1420.012 C 1080.0 1420.012 1080.0 1153.073 1240 1153.073 L 1240 1155.199 C 1080.0 1155.199 1080.0 1422.139 920 1422.139 Z" fill="#3976b9" fill-opacity="0.62"><title>2nd listed → 3rd listed: Shared PORG (campus unknown) → Outside Brno K/81: 3 applicants</title></path>
+<path d="M 920 1422.139 C 1080.0 1422.139 1080.0 1642.661 1240 1642.661 L 1240 1646.914 C 1080.0 1646.914 1080.0 1426.392 920 1426.392 Z" fill="#3976b9" fill-opacity="0.62"><title>2nd listed → 3rd listed: Shared PORG (campus unknown) → No choice: 6 applicants</title></path>
+<path d="M 920 1506.120 C 1080.0 1506.120 1080.0 261.878 1240 261.878 L 1240 274.638 C 1080.0 274.638 1080.0 1518.881 920 1518.881 Z" fill="#cb6342" fill-opacity="0.62"><title>2nd listed → 3rd listed: Řečkovice → Bigy: 18 applicants; observed thresholds: 74 → 69</title></path>
+<path d="M 920 1518.881 C 1080.0 1518.881 1080.0 382.282 1240 382.282 L 1240 393.625 C 1080.0 393.625 1080.0 1530.224 920 1530.224 Z" fill="#cb6342" fill-opacity="0.62"><title>2nd listed → 3rd listed: Řečkovice → Bystrc: 16 applicants; observed thresholds: 74 → 72</title></path>
+<path d="M 920 1530.224 C 1080.0 1530.224 1080.0 815.053 1240 815.053 L 1240 833.485 C 1080.0 833.485 1080.0 1548.656 920 1548.656 Z" fill="#cb6342" fill-opacity="0.62"><title>2nd listed → 3rd listed: Řečkovice → Jaroška: 26 applicants; observed thresholds: 74 → 69</title></path>
+<path d="M 920 1548.656 C 1080.0 1548.656 1080.0 918.982 1240 918.982 L 1240 931.034 C 1080.0 931.034 1080.0 1560.707 920 1560.707 Z" fill="#777777" fill-opacity="0.62"><title>2nd listed → 3rd listed: Řečkovice → Lerch: 17 applicants; observed thresholds: 74 → 78</title></path>
+<path d="M 920 1560.707 C 1080.0 1560.707 1080.0 1028.584 1240 1028.584 L 1240 1039.218 C 1080.0 1039.218 1080.0 1571.341 920 1571.341 Z" fill="#cb6342" fill-opacity="0.62"><title>2nd listed → 3rd listed: Řečkovice → Moravské: 15 applicants; observed thresholds: 74 → 60</title></path>
+<path d="M 920 1571.341 C 1080.0 1571.341 1080.0 1646.914 1240 1646.914 L 1240 1658.966 C 1080.0 1658.966 1080.0 1583.393 920 1583.393 Z" fill="#cb6342" fill-opacity="0.62"><title>2nd listed → 3rd listed: Řečkovice → No choice: 17 applicants</title></path>
+<path d="M 920 1639.116 C 1080.0 1639.116 1080.0 1658.966 1240 1658.966 L 1240 1745.455 C 1080.0 1745.455 1080.0 1725.605 920 1725.605 Z" fill="#d28b24" fill-opacity="0.62"><title>2nd listed → 3rd listed: No choice → No choice: 122 applicants</title></path>
+<g><title>AKADEMIA: 27 applicants</title>
+<rect x="40" y="170.000" width="280" height="61.000" rx="4" fill="#f6f9fc" stroke="#3976b9" stroke-width="2"/>
+<rect x="40" y="170.000" width="7" height="61.000" fill="#3976b9"/>
+<text x="57" y="193.000" font-family="sans-serif" font-size="16" fill="#172536">AKADEMIA</text>
+<text x="57" y="214.000" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">27 applicants</text></g>
+<g><title>Bigy: 145 applicants</title>
+<rect x="40" y="253.000" width="280" height="118.794" rx="4" fill="#f6f9fc" stroke="#cb6342" stroke-width="2"/>
+<rect x="40" y="253.000" width="7" height="118.794" fill="#cb6342"/>
+<text x="57" y="276.000" font-family="sans-serif" font-size="16" fill="#172536">Bigy</text>
+<text x="57" y="297.000" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">145 applicants</text></g>
+<g><title>Bystrc: 148 applicants</title>
+<rect x="40" y="393.794" width="280" height="120.921" rx="4" fill="#f6f9fc" stroke="#32866d" stroke-width="2"/>
+<rect x="40" y="393.794" width="7" height="120.921" fill="#32866d"/>
+<text x="57" y="416.794" font-family="sans-serif" font-size="16" fill="#172536">Bystrc</text>
+<text x="57" y="437.794" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">148 applicants</text></g>
+<g><title>Cyrilometodějské: 102 applicants</title>
+<rect x="40" y="536.715" width="280" height="88.310" rx="4" fill="#f6f9fc" stroke="#9163a9" stroke-width="2"/>
+<rect x="40" y="536.715" width="7" height="88.310" fill="#9163a9"/>
+<text x="57" y="559.715" font-family="sans-serif" font-size="16" fill="#172536">Cyrilometodějsk</text>
+<text x="57" y="580.715" font-family="sans-serif" font-size="16" fill="#172536">é</text>
+<text x="57" y="601.715" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">102 applicants</text></g>
+<g><title>EKO: 82 applicants</title>
+<rect x="40" y="647.025" width="280" height="74.132" rx="4" fill="#f6f9fc" stroke="#b48628" stroke-width="2"/>
+<rect x="40" y="647.025" width="7" height="74.132" fill="#b48628"/>
+<text x="57" y="670.025" font-family="sans-serif" font-size="16" fill="#172536">EKO</text>
+<text x="57" y="691.025" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">82 applicants</text></g>
+<g><title>Globe: 5 applicants</title>
+<rect x="40" y="743.157" width="280" height="61.000" rx="4" fill="#f6f9fc" stroke="#4e8d9f" stroke-width="2"/>
+<rect x="40" y="743.157" width="7" height="61.000" fill="#4e8d9f"/>
+<text x="57" y="766.157" font-family="sans-serif" font-size="16" fill="#172536">Globe</text>
+<text x="57" y="787.157" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">5 applicants</text></g>
+<g><title>Jaroška: 195 applicants</title>
+<rect x="40" y="826.157" width="280" height="154.240" rx="4" fill="#f6f9fc" stroke="#bd6480" stroke-width="2"/>
+<rect x="40" y="826.157" width="7" height="154.240" fill="#bd6480"/>
+<text x="57" y="849.157" font-family="sans-serif" font-size="16" fill="#172536">Jaroška</text>
+<text x="57" y="870.157" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">195 applicants</text></g>
+<g><title>Lerch: 196 applicants</title>
+<rect x="40" y="1002.397" width="280" height="154.949" rx="4" fill="#f6f9fc" stroke="#71873e" stroke-width="2"/>
+<rect x="40" y="1002.397" width="7" height="154.949" fill="#71873e"/>
+<text x="57" y="1025.397" font-family="sans-serif" font-size="16" fill="#172536">Lerch</text>
+<text x="57" y="1046.397" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">196 applicants</text></g>
+<g><title>Moravské: 29 applicants</title>
+<rect x="40" y="1179.346" width="280" height="61.000" rx="4" fill="#f6f9fc" stroke="#796fbd" stroke-width="2"/>
+<rect x="40" y="1179.346" width="7" height="61.000" fill="#796fbd"/>
+<text x="57" y="1202.346" font-family="sans-serif" font-size="16" fill="#172536">Moravské</text>
+<text x="57" y="1223.346" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">29 applicants</text></g>
+<g><title>P. Křížkovského: 53 applicants</title>
+<rect x="40" y="1262.346" width="280" height="61.000" rx="4" fill="#f6f9fc" stroke="#bd7840" stroke-width="2"/>
+<rect x="40" y="1262.346" width="7" height="61.000" fill="#bd7840"/>
+<text x="57" y="1285.346" font-family="sans-serif" font-size="16" fill="#172536">P. Křížkovského</text>
+<text x="57" y="1306.346" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">53 applicants</text></g>
+<g><title>Řečkovice: 217 applicants</title>
+<rect x="40" y="1345.346" width="280" height="169.837" rx="4" fill="#f6f9fc" stroke="#398b88" stroke-width="2"/>
+<rect x="40" y="1345.346" width="7" height="169.837" fill="#398b88"/>
+<text x="57" y="1368.346" font-family="sans-serif" font-size="16" fill="#172536">Řečkovice</text>
+<text x="57" y="1389.346" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">217 applicants</text></g>
+<g><title>AKADEMIA: 19 applicants</title>
+<rect x="640" y="170.000" width="280" height="61.000" rx="4" fill="#f6f9fc" stroke="#3976b9" stroke-width="2"/>
+<rect x="640" y="170.000" width="7" height="61.000" fill="#3976b9"/>
+<text x="657" y="193.000" font-family="sans-serif" font-size="16" fill="#172536">AKADEMIA</text>
+<text x="657" y="214.000" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">19 applicants</text></g>
+<g><title>Bigy: 140 applicants</title>
+<rect x="640" y="253.000" width="280" height="115.249" rx="4" fill="#f6f9fc" stroke="#cb6342" stroke-width="2"/>
+<rect x="640" y="253.000" width="7" height="115.249" fill="#cb6342"/>
+<text x="657" y="276.000" font-family="sans-serif" font-size="16" fill="#172536">Bigy</text>
+<text x="657" y="297.000" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">140 applicants</text></g>
+<g><title>Bystrc: 97 applicants</title>
+<rect x="640" y="390.249" width="280" height="84.766" rx="4" fill="#f6f9fc" stroke="#32866d" stroke-width="2"/>
+<rect x="640" y="390.249" width="7" height="84.766" fill="#32866d"/>
+<text x="657" y="413.249" font-family="sans-serif" font-size="16" fill="#172536">Bystrc</text>
+<text x="657" y="434.249" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">97 applicants</text></g>
+<g><title>Cyrilometodějské: 90 applicants</title>
+<rect x="640" y="497.015" width="280" height="82.000" rx="4" fill="#f6f9fc" stroke="#9163a9" stroke-width="2"/>
+<rect x="640" y="497.015" width="7" height="82.000" fill="#9163a9"/>
+<text x="657" y="520.015" font-family="sans-serif" font-size="16" fill="#172536">Cyrilometodějsk</text>
+<text x="657" y="541.015" font-family="sans-serif" font-size="16" fill="#172536">é</text>
+<text x="657" y="562.015" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">90 applicants</text></g>
+<g><title>EKO: 43 applicants</title>
+<rect x="640" y="601.015" width="280" height="61.000" rx="4" fill="#f6f9fc" stroke="#b48628" stroke-width="2"/>
+<rect x="640" y="601.015" width="7" height="61.000" fill="#b48628"/>
+<text x="657" y="624.015" font-family="sans-serif" font-size="16" fill="#172536">EKO</text>
+<text x="657" y="645.015" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">43 applicants</text></g>
+<g><title>Globe: 5 applicants</title>
+<rect x="640" y="684.015" width="280" height="61.000" rx="4" fill="#f6f9fc" stroke="#4e8d9f" stroke-width="2"/>
+<rect x="640" y="684.015" width="7" height="61.000" fill="#4e8d9f"/>
+<text x="657" y="707.015" font-family="sans-serif" font-size="16" fill="#172536">Globe</text>
+<text x="657" y="728.015" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">5 applicants</text></g>
+<g><title>Jaroška: 229 applicants</title>
+<rect x="640" y="767.015" width="280" height="178.344" rx="4" fill="#f6f9fc" stroke="#bd6480" stroke-width="2"/>
+<rect x="640" y="767.015" width="7" height="178.344" fill="#bd6480"/>
+<text x="657" y="790.015" font-family="sans-serif" font-size="16" fill="#172536">Jaroška</text>
+<text x="657" y="811.015" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">229 applicants</text></g>
+<g><title>Lerch: 137 applicants</title>
+<rect x="640" y="967.359" width="280" height="113.123" rx="4" fill="#f6f9fc" stroke="#71873e" stroke-width="2"/>
+<rect x="640" y="967.359" width="7" height="113.123" fill="#71873e"/>
+<text x="657" y="990.359" font-family="sans-serif" font-size="16" fill="#172536">Lerch</text>
+<text x="657" y="1011.359" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">137 applicants</text></g>
+<g><title>Moravské: 46 applicants</title>
+<rect x="640" y="1102.481" width="280" height="61.000" rx="4" fill="#f6f9fc" stroke="#796fbd" stroke-width="2"/>
+<rect x="640" y="1102.481" width="7" height="61.000" fill="#796fbd"/>
+<text x="657" y="1125.481" font-family="sans-serif" font-size="16" fill="#172536">Moravské</text>
+<text x="657" y="1146.481" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">46 applicants</text></g>
+<g><title>Outside Brno K/81: 94 applicants</title>
+<rect x="640" y="1185.481" width="280" height="82.639" rx="4" fill="#f6f9fc" stroke="#398b88" stroke-width="2"/>
+<rect x="640" y="1185.481" width="7" height="82.639" fill="#398b88"/>
+<text x="657" y="1208.481" font-family="sans-serif" font-size="16" fill="#172536">Outside Brno</text>
+<text x="657" y="1229.481" font-family="sans-serif" font-size="16" fill="#172536">K/81</text>
+<text x="657" y="1250.481" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">94 applicants</text></g>
+<g><title>P. Křížkovského: 16 applicants</title>
+<rect x="640" y="1290.120" width="280" height="61.000" rx="4" fill="#f6f9fc" stroke="#a96365" stroke-width="2"/>
+<rect x="640" y="1290.120" width="7" height="61.000" fill="#a96365"/>
+<text x="657" y="1313.120" font-family="sans-serif" font-size="16" fill="#172536">P. Křížkovského</text>
+<text x="657" y="1334.120" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">16 applicants</text></g>
+<g><title>Shared PORG (campus unknown): 25 applicants</title>
+<rect x="640" y="1373.120" width="280" height="103.000" rx="4" fill="#f6f9fc" stroke="#3976b9" stroke-width="2"/>
+<rect x="640" y="1373.120" width="7" height="103.000" fill="#3976b9"/>
+<text x="657" y="1396.120" font-family="sans-serif" font-size="16" fill="#172536">Shared PORG</text>
+<text x="657" y="1417.120" font-family="sans-serif" font-size="16" fill="#172536">(campus</text>
+<text x="657" y="1438.120" font-family="sans-serif" font-size="16" fill="#172536">unknown)</text>
+<text x="657" y="1459.120" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">25 applicants</text></g>
+<g><title>Řečkovice: 134 applicants</title>
+<rect x="640" y="1498.120" width="280" height="110.996" rx="4" fill="#f6f9fc" stroke="#cb6342" stroke-width="2"/>
+<rect x="640" y="1498.120" width="7" height="110.996" fill="#cb6342"/>
+<text x="657" y="1521.120" font-family="sans-serif" font-size="16" fill="#172536">Řečkovice</text>
+<text x="657" y="1542.120" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">134 applicants</text></g>
+<g><title>No choice: 123 applicants</title>
+<rect x="640" y="1631.116" width="280" height="103.198" rx="4" fill="#fff1d2" stroke="#bc7616" stroke-width="2"/>
+<rect x="640" y="1631.116" width="7" height="103.198" fill="#bc7616"/>
+<text x="657" y="1654.116" font-family="sans-serif" font-size="16" fill="#172536">No choice</text>
+<text x="657" y="1675.116" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">123 applicants</text></g>
+<g><title>AKADEMIA: 22 applicants</title>
+<rect x="1240" y="170.000" width="280" height="61.000" rx="4" fill="#f6f9fc" stroke="#3976b9" stroke-width="2"/>
+<rect x="1240" y="170.000" width="7" height="61.000" fill="#3976b9"/>
+<text x="1257" y="193.000" font-family="sans-serif" font-size="16" fill="#172536">AKADEMIA</text>
+<text x="1257" y="214.000" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">22 applicants</text></g>
+<g><title>Bigy: 61 applicants</title>
+<rect x="1240" y="253.000" width="280" height="61.000" rx="4" fill="#f6f9fc" stroke="#cb6342" stroke-width="2"/>
+<rect x="1240" y="253.000" width="7" height="61.000" fill="#cb6342"/>
+<text x="1257" y="276.000" font-family="sans-serif" font-size="16" fill="#172536">Bigy</text>
+<text x="1257" y="297.000" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">61 applicants</text></g>
+<g><title>Bystrc: 96 applicants</title>
+<rect x="1240" y="336.000" width="280" height="84.057" rx="4" fill="#f6f9fc" stroke="#32866d" stroke-width="2"/>
+<rect x="1240" y="336.000" width="7" height="84.057" fill="#32866d"/>
+<text x="1257" y="359.000" font-family="sans-serif" font-size="16" fill="#172536">Bystrc</text>
+<text x="1257" y="380.000" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">96 applicants</text></g>
+<g><title>Cyrilometodějské: 37 applicants</title>
+<rect x="1240" y="442.057" width="280" height="82.000" rx="4" fill="#f6f9fc" stroke="#9163a9" stroke-width="2"/>
+<rect x="1240" y="442.057" width="7" height="82.000" fill="#9163a9"/>
+<text x="1257" y="465.057" font-family="sans-serif" font-size="16" fill="#172536">Cyrilometodějsk</text>
+<text x="1257" y="486.057" font-family="sans-serif" font-size="16" fill="#172536">é</text>
+<text x="1257" y="507.057" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">37 applicants</text></g>
+<g><title>EKO: 38 applicants</title>
+<rect x="1240" y="546.057" width="280" height="61.000" rx="4" fill="#f6f9fc" stroke="#b48628" stroke-width="2"/>
+<rect x="1240" y="546.057" width="7" height="61.000" fill="#b48628"/>
+<text x="1257" y="569.057" font-family="sans-serif" font-size="16" fill="#172536">EKO</text>
+<text x="1257" y="590.057" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">38 applicants</text></g>
+<g><title>Globe: 5 applicants</title>
+<rect x="1240" y="629.057" width="280" height="61.000" rx="4" fill="#f6f9fc" stroke="#4e8d9f" stroke-width="2"/>
+<rect x="1240" y="629.057" width="7" height="61.000" fill="#4e8d9f"/>
+<text x="1257" y="652.057" font-family="sans-serif" font-size="16" fill="#172536">Globe</text>
+<text x="1257" y="673.057" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">5 applicants</text></g>
+<g><title>Jaroška: 170 applicants</title>
+<rect x="1240" y="712.057" width="280" height="136.517" rx="4" fill="#f6f9fc" stroke="#bd6480" stroke-width="2"/>
+<rect x="1240" y="712.057" width="7" height="136.517" fill="#bd6480"/>
+<text x="1257" y="735.057" font-family="sans-serif" font-size="16" fill="#172536">Jaroška</text>
+<text x="1257" y="756.057" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">170 applicants</text></g>
+<g><title>Lerch: 102 applicants</title>
+<rect x="1240" y="870.574" width="280" height="88.310" rx="4" fill="#f6f9fc" stroke="#71873e" stroke-width="2"/>
+<rect x="1240" y="870.574" width="7" height="88.310" fill="#71873e"/>
+<text x="1257" y="893.574" font-family="sans-serif" font-size="16" fill="#172536">Lerch</text>
+<text x="1257" y="914.574" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">102 applicants</text></g>
+<g><title>Moravské: 97 applicants</title>
+<rect x="1240" y="980.884" width="280" height="84.766" rx="4" fill="#f6f9fc" stroke="#796fbd" stroke-width="2"/>
+<rect x="1240" y="980.884" width="7" height="84.766" fill="#796fbd"/>
+<text x="1257" y="1003.884" font-family="sans-serif" font-size="16" fill="#172536">Moravské</text>
+<text x="1257" y="1024.884" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">97 applicants</text></g>
+<g><title>Outside Brno K/81: 117 applicants</title>
+<rect x="1240" y="1087.650" width="280" height="98.944" rx="4" fill="#f6f9fc" stroke="#bd7840" stroke-width="2"/>
+<rect x="1240" y="1087.650" width="7" height="98.944" fill="#bd7840"/>
+<text x="1257" y="1110.650" font-family="sans-serif" font-size="16" fill="#172536">Outside Brno</text>
+<text x="1257" y="1131.650" font-family="sans-serif" font-size="16" fill="#172536">K/81</text>
+<text x="1257" y="1152.650" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">117 applicants</text></g>
+<g><title>P. Křížkovského: 20 applicants</title>
+<rect x="1240" y="1208.594" width="280" height="61.000" rx="4" fill="#f6f9fc" stroke="#398b88" stroke-width="2"/>
+<rect x="1240" y="1208.594" width="7" height="61.000" fill="#398b88"/>
+<text x="1257" y="1231.594" font-family="sans-serif" font-size="16" fill="#172536">P. Křížkovského</text>
+<text x="1257" y="1252.594" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">20 applicants</text></g>
+<g><title>Shared PORG (campus unknown): 30 applicants</title>
+<rect x="1240" y="1291.594" width="280" height="103.000" rx="4" fill="#f6f9fc" stroke="#a96365" stroke-width="2"/>
+<rect x="1240" y="1291.594" width="7" height="103.000" fill="#a96365"/>
+<text x="1257" y="1314.594" font-family="sans-serif" font-size="16" fill="#172536">Shared PORG</text>
+<text x="1257" y="1335.594" font-family="sans-serif" font-size="16" fill="#172536">(campus</text>
+<text x="1257" y="1356.594" font-family="sans-serif" font-size="16" fill="#172536">unknown)</text>
+<text x="1257" y="1377.594" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">30 applicants</text></g>
+<g><title>Řečkovice: 120 applicants</title>
+<rect x="1240" y="1416.594" width="280" height="101.071" rx="4" fill="#f6f9fc" stroke="#3976b9" stroke-width="2"/>
+<rect x="1240" y="1416.594" width="7" height="101.071" fill="#3976b9"/>
+<text x="1257" y="1439.594" font-family="sans-serif" font-size="16" fill="#172536">Řečkovice</text>
+<text x="1257" y="1460.594" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">120 applicants</text></g>
+<g><title>No choice: 284 applicants</title>
+<rect x="1240" y="1539.665" width="280" height="217.334" rx="4" fill="#fff1d2" stroke="#bc7616" stroke-width="2"/>
+<rect x="1240" y="1539.665" width="7" height="217.334" fill="#bc7616"/>
+<text x="1257" y="1562.665" font-family="sans-serif" font-size="16" fill="#172536">No choice</text>
+<text x="1257" y="1583.665" font-family="sans-serif" font-size="15" font-weight="bold" fill="#34495e">284 applicants</text></g>
+</svg>

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="790" viewBox="0 0 1100 790" role="img" aria-labelledby="title desc">
+<title id="title">Math score exceedance: Share of scored applicants</title>
+<desc id="desc">Brno K/81 applicants, not admits. Curves show math score scores greater than or equal to each threshold; denominators are scored applicants in each year. The 35 to 40 point band is highlighted.</desc>
+<rect width="1100" height="790" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#202833">
+<text x="100" y="38" font-size="25" font-weight="bold">Math score exceedance — Share of scored applicants</text>
+<text x="100" y="65" font-size="16">Brno K/81 applicants, not admits · raw score ≥ threshold · scored applicants only</text>
+<rect x="751.0" y="175" width="93.0" height="390" fill="#f7edc1"/>
+<text x="806.8" y="192" text-anchor="middle" font-size="12" fill="#75662d">35–40</text>
+<text x="100" y="163" font-size="14">% of scored cohort</text>
+<line x1="100" y1="105" x2="142" y2="105" stroke="#1565a0" stroke-width="3" stroke-dasharray=""/>
+<text x="150" y="110" font-size="16">2024 (n=1,423)</text>
+<line x1="410" y1="105" x2="452" y2="105" stroke="#b34c24" stroke-width="3" stroke-dasharray="10 5"/>
+<text x="460" y="110" font-size="16">2025 (n=1,446)</text>
+<line x1="720" y1="105" x2="762" y2="105" stroke="#42762b" stroke-width="3" stroke-dasharray="3 5"/>
+<text x="770" y="110" font-size="16">2026 (n=1,439)</text>
+<line x1="100" y1="565.0" x2="1030" y2="565.0" stroke="#dde2e7"/>
+<text x="88" y="570.0" text-anchor="end" font-size="13">0</text>
+<line x1="100" y1="487.0" x2="1030" y2="487.0" stroke="#dde2e7"/>
+<text x="88" y="492.0" text-anchor="end" font-size="13">20</text>
+<line x1="100" y1="409.0" x2="1030" y2="409.0" stroke="#dde2e7"/>
+<text x="88" y="414.0" text-anchor="end" font-size="13">40</text>
+<line x1="100" y1="331.0" x2="1030" y2="331.0" stroke="#dde2e7"/>
+<text x="88" y="336.0" text-anchor="end" font-size="13">60</text>
+<line x1="100" y1="253.0" x2="1030" y2="253.0" stroke="#dde2e7"/>
+<text x="88" y="258.0" text-anchor="end" font-size="13">80</text>
+<line x1="100" y1="175.0" x2="1030" y2="175.0" stroke="#dde2e7"/>
+<text x="88" y="180.0" text-anchor="end" font-size="13">100</text>
+<line x1="100.0" y1="565" x2="100.0" y2="571" stroke="#374151"/>
+<text x="100.0" y="589" text-anchor="middle" font-size="14">0</text>
+<line x1="193.0" y1="565" x2="193.0" y2="571" stroke="#374151"/>
+<text x="193.0" y="589" text-anchor="middle" font-size="14">5</text>
+<line x1="286.0" y1="565" x2="286.0" y2="571" stroke="#374151"/>
+<text x="286.0" y="589" text-anchor="middle" font-size="14">10</text>
+<line x1="379.0" y1="565" x2="379.0" y2="571" stroke="#374151"/>
+<text x="379.0" y="589" text-anchor="middle" font-size="14">15</text>
+<line x1="472.0" y1="565" x2="472.0" y2="571" stroke="#374151"/>
+<text x="472.0" y="589" text-anchor="middle" font-size="14">20</text>
+<line x1="565.0" y1="565" x2="565.0" y2="571" stroke="#374151"/>
+<text x="565.0" y="589" text-anchor="middle" font-size="14">25</text>
+<line x1="658.0" y1="565" x2="658.0" y2="571" stroke="#374151"/>
+<text x="658.0" y="589" text-anchor="middle" font-size="14">30</text>
+<line x1="751.0" y1="565" x2="751.0" y2="571" stroke="#374151"/>
+<text x="751.0" y="589" text-anchor="middle" font-size="14">35</text>
+<line x1="844.0" y1="565" x2="844.0" y2="571" stroke="#374151"/>
+<text x="844.0" y="589" text-anchor="middle" font-size="14">40</text>
+<line x1="937.0" y1="565" x2="937.0" y2="571" stroke="#374151"/>
+<text x="937.0" y="589" text-anchor="middle" font-size="14">45</text>
+<line x1="1030.0" y1="565" x2="1030.0" y2="571" stroke="#374151"/>
+<text x="1030.0" y="589" text-anchor="middle" font-size="14">50</text>
+<path d="M 100 175 V 565 H 1030" fill="none" stroke="#374151"/>
+<text x="565.0" y="614" text-anchor="middle" font-size="16">Raw math score threshold (0–50)</text>
+<polyline points="100.0,175.0 118.6,175.0 137.2,175.3 155.8,175.3 174.4,175.3 193.0,175.5 211.6,175.5 230.2,176.6 248.8,177.2 267.4,179.1 286.0,181.6 304.6,182.1 323.2,186.8 341.8,190.6 360.4,194.7 379.0,199.4 397.6,205.4 416.2,211.5 434.8,216.4 453.4,223.2 472.0,230.6 490.6,240.0 509.2,246.3 527.8,257.5 546.4,265.4 565.0,275.0 583.6,284.4 602.2,292.8 620.8,301.9 639.4,312.0 658.0,323.5 676.6,337.2 695.2,350.4 713.8,363.3 732.4,378.1 751.0,392.6 769.6,405.5 788.2,418.4 806.8,432.1 825.4,446.3 844.0,460.0 862.6,476.2 881.2,485.8 899.8,500.9 918.4,510.2 937.0,524.4 955.6,531.8 974.2,546.9 992.8,550.5 1011.4,559.8 1030.0,560.3" fill="none" stroke="#1565a0" stroke-width="3" stroke-dasharray=""/>
+<circle cx="751.0" cy="392.6" r="4" fill="#1565a0" stroke="white" stroke-width="1"/>
+<circle cx="806.8" cy="432.1" r="4" fill="#1565a0" stroke="white" stroke-width="1"/>
+<circle cx="844.0" cy="460.0" r="4" fill="#1565a0" stroke="white" stroke-width="1"/>
+<polyline points="100.0,175.0 118.6,175.3 137.2,175.3 155.8,175.5 174.4,177.7 193.0,178.8 211.6,181.2 230.2,184.4 248.8,192.0 267.4,196.8 286.0,203.9 304.6,213.6 323.2,224.6 341.8,232.4 360.4,244.3 379.0,255.4 397.6,270.2 416.2,283.4 434.8,293.1 453.4,309.9 472.0,319.8 490.6,335.2 509.2,346.3 527.8,361.6 546.4,374.3 565.0,388.6 583.6,401.8 602.2,412.6 620.8,423.4 639.4,436.3 658.0,447.7 676.6,458.5 695.2,469.5 713.8,479.2 732.4,488.7 751.0,499.2 769.6,508.6 788.2,514.8 806.8,521.8 825.4,528.0 844.0,534.0 862.6,540.2 881.2,544.2 899.8,548.3 918.4,551.0 937.0,554.2 955.6,556.9 974.2,559.6 992.8,560.1 1011.4,563.4 1030.0,563.4" fill="none" stroke="#b34c24" stroke-width="3" stroke-dasharray="10 5"/>
+<circle cx="751.0" cy="499.2" r="4" fill="#b34c24" stroke="white" stroke-width="1"/>
+<circle cx="806.8" cy="521.8" r="4" fill="#b34c24" stroke="white" stroke-width="1"/>
+<circle cx="844.0" cy="534.0" r="4" fill="#b34c24" stroke="white" stroke-width="1"/>
+<polyline points="100.0,175.0 118.6,175.3 137.2,175.3 155.8,176.1 174.4,177.2 193.0,179.3 211.6,181.5 230.2,185.3 248.8,188.0 267.4,191.3 286.0,199.4 304.6,204.3 323.2,212.4 341.8,222.4 360.4,230.3 379.0,235.2 397.6,242.2 416.2,250.6 434.8,261.5 453.4,274.2 472.0,283.7 490.6,293.4 509.2,307.8 527.8,319.2 546.4,332.2 565.0,343.3 583.6,355.2 602.2,366.1 620.8,376.9 639.4,387.8 658.0,399.4 676.6,407.5 695.2,418.4 713.8,433.3 732.4,444.9 751.0,457.9 769.6,470.4 788.2,482.1 806.8,495.3 825.4,506.2 844.0,514.0 862.6,520.0 881.2,529.8 899.8,538.2 918.4,544.1 937.0,549.0 955.6,554.2 974.2,555.8 992.8,560.7 1011.4,563.1 1030.0,563.9" fill="none" stroke="#42762b" stroke-width="3" stroke-dasharray="3 5"/>
+<circle cx="751.0" cy="457.9" r="4" fill="#42762b" stroke="white" stroke-width="1"/>
+<circle cx="806.8" cy="495.3" r="4" fill="#42762b" stroke="white" stroke-width="1"/>
+<circle cx="844.0" cy="514.0" r="4" fill="#42762b" stroke="white" stroke-width="1"/>
+<text x="100" y="655" font-size="15" font-weight="bold">Highlighted thresholds (math score ≥ x)</text>
+<text x="100" y="680" font-size="14" font-weight="bold">Year (denominator)</text>
+<text x="510" y="680" font-size="14" font-weight="bold">≥ 35</text>
+<text x="700" y="680" font-size="14" font-weight="bold">≥ 38</text>
+<text x="890" y="680" font-size="14" font-weight="bold">≥ 40</text>
+<text x="100" y="705" font-size="14" fill="#1565a0">2024 (n=1,423)</text>
+<text x="510" y="705" font-size="14" fill="#1565a0">44.2%</text>
+<text x="700" y="705" font-size="14" fill="#1565a0">34.1%</text>
+<text x="890" y="705" font-size="14" fill="#1565a0">26.9%</text>
+<text x="100" y="728" font-size="14" fill="#b34c24">2025 (n=1,446)</text>
+<text x="510" y="728" font-size="14" fill="#b34c24">16.9%</text>
+<text x="700" y="728" font-size="14" fill="#b34c24">11.1%</text>
+<text x="890" y="728" font-size="14" fill="#b34c24">8.0%</text>
+<text x="100" y="751" font-size="14" fill="#42762b">2026 (n=1,439)</text>
+<text x="510" y="751" font-size="14" fill="#42762b">27.4%</text>
+<text x="700" y="751" font-size="14" fill="#42762b">17.9%</text>
+<text x="890" y="751" font-size="14" fill="#42762b">13.1%</text>
+</g></svg>

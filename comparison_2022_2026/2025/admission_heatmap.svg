@@ -1,0 +1,297 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" fill="#202b36" viewBox="0 0 1331 614" width="1331" height="614">
+<title id="title">2025 cumulative admission outcomes by score threshold</title>
+<desc id="desc">For each school or local track and minimum five-point score tier, the share assigned there among scored applicants not placed higher. Cells show percent and admitted over denominator. Blank cells have no observations. Some rows may use optional local data.</desc>
+<style>text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}.head{font-size:13px;font-weight:650}.row{font-size:12px}.cell{font-size:10px;font-weight:600}.threshold{font-size:11px;font-weight:650}.note{font-size:12px;fill:#45515e}</style>
+<rect width="100%" height="100%" fill="#fff"/>
+<text class="head" x="22" y="27">Cumulative 2025 assignments among scored applicants not placed higher</text>
+<text class="note" x="22" y="49">Observed 2025 outcomes only — not a forecast. Threshold = minimum score tier (≥); each band is counted once.</text>
+<text class="note" x="22" y="68">Hardest first: higher interpolated JPZ at 90%. Unranked rows never exceed 90%.</text>
+<text class="head" x="310" y="98" text-anchor="end">School / track</text>
+<text class="head" x="455" y="98" text-anchor="end">90% crossing</text>
+<text class="head" x="503.0" y="98" text-anchor="middle">≥0</text>
+<text class="head" x="579.0" y="98" text-anchor="middle">≥45</text>
+<text class="head" x="655.0" y="98" text-anchor="middle">≥50</text>
+<text class="head" x="731.0" y="98" text-anchor="middle">≥55</text>
+<text class="head" x="807.0" y="98" text-anchor="middle">≥60</text>
+<text class="head" x="883.0" y="98" text-anchor="middle">≥65</text>
+<text class="head" x="959.0" y="98" text-anchor="middle">≥70</text>
+<text class="head" x="1035.0" y="98" text-anchor="middle">≥75</text>
+<text class="head" x="1111.0" y="98" text-anchor="middle">≥80</text>
+<text class="head" x="1187.0" y="98" text-anchor="middle">≥85</text>
+<text class="head" x="1263.0" y="98" text-anchor="middle">≥90</text>
+<text class="row" x="310" y="142" text-anchor="end">Gymnázium Matyáše Lercha</text>
+<text class="threshold" x="455" y="142" text-anchor="end">≈77.1</text>
+<rect x="467" y="122" width="72" height="31" rx="3" fill="#bb4a36" stroke="#ffffff"><title>Gymnázium Matyáše Lercha, ≥0: 29/401 (7.2%)</title></rect>
+<text class="cell" x="503.0" y="142" text-anchor="middle" fill="#17212b">7% · 29/401</text>
+<rect x="543" y="122" width="72" height="31" rx="3" fill="#c35d3c" stroke="#ffffff"><title>Gymnázium Matyáše Lercha, ≥45: 29/216 (13.4%)</title></rect>
+<text class="cell" x="579.0" y="142" text-anchor="middle" fill="#17212b">13% · 29/216</text>
+<rect x="619" y="122" width="72" height="31" rx="3" fill="#c6643e" stroke="#ffffff"><title>Gymnázium Matyáše Lercha, ≥50: 29/183 (15.8%)</title></rect>
+<text class="cell" x="655.0" y="142" text-anchor="middle" fill="#17212b">16% · 29/183</text>
+<rect x="695" y="122" width="72" height="31" rx="3" fill="#cd7642" stroke="#ffffff"><title>Gymnázium Matyáše Lercha, ≥55: 29/135 (21.5%)</title></rect>
+<text class="cell" x="731.0" y="142" text-anchor="middle" fill="#17212b">21% · 29/135</text>
+<rect x="771" y="122" width="72" height="31" rx="3" fill="#d68948" stroke="#ffffff"><title>Gymnázium Matyáše Lercha, ≥60: 29/104 (27.9%)</title></rect>
+<text class="cell" x="807.0" y="142" text-anchor="middle" fill="#17212b">28% · 29/104</text>
+<rect x="847" y="122" width="72" height="31" rx="3" fill="#eaba56" stroke="#ffffff"><title>Gymnázium Matyáše Lercha, ≥65: 29/66 (43.9%)</title></rect>
+<text class="cell" x="883.0" y="142" text-anchor="middle" fill="#17212b">44% · 29/66</text>
+<rect x="923" y="122" width="72" height="31" rx="3" fill="#c5bc5b" stroke="#ffffff"><title>Gymnázium Matyáše Lercha, ≥70: 29/47 (61.7%)</title></rect>
+<text class="cell" x="959.0" y="142" text-anchor="middle" fill="#17212b">62% · 29/47</text>
+<rect x="999" y="122" width="72" height="31" rx="3" fill="#69995b" stroke="#ffffff"><title>Gymnázium Matyáše Lercha, ≥75: 29/34 (85.3%)</title></rect>
+<text class="cell" x="1035.0" y="142" text-anchor="middle" fill="#ffffff">85% · 29/34</text>
+<rect x="1075" y="122" width="72" height="31" rx="3" fill="#3e895b" stroke="#ffffff"><title>Gymnázium Matyáše Lercha, ≥80: 26/27 (96.3%)</title></rect>
+<text class="cell" x="1111.0" y="142" text-anchor="middle" fill="#ffffff">96% · 26/27</text>
+<rect x="1151" y="122" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>Gymnázium Matyáše Lercha, ≥85: 11/11 (100.0%)</title></rect>
+<text class="cell" x="1187.0" y="142" text-anchor="middle" fill="#ffffff">100% · 11/11</text>
+<rect x="1227" y="122" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>Gymnázium Matyáše Lercha, ≥90: 7/7 (100.0%)</title></rect>
+<text class="cell" x="1263.0" y="142" text-anchor="middle" fill="#ffffff">100% · 7/7</text>
+<text class="row" x="310" y="177" text-anchor="end">Cyrilomet.gymnázium a SOŠ pedagog. Brno</text>
+<text class="threshold" x="455" y="177" text-anchor="end">≈69.7</text>
+<rect x="467" y="157" width="72" height="31" rx="3" fill="#c6643d" stroke="#ffffff"><title>Cyrilomet.gymnázium a SOŠ pedagog. Brno, ≥0: 30/192 (15.6%)</title></rect>
+<text class="cell" x="503.0" y="177" text-anchor="middle" fill="#17212b">16% · 30/192</text>
+<rect x="543" y="157" width="72" height="31" rx="3" fill="#d28046" stroke="#ffffff"><title>Cyrilomet.gymnázium a SOŠ pedagog. Brno, ≥45: 30/120 (25.0%)</title></rect>
+<text class="cell" x="579.0" y="177" text-anchor="middle" fill="#17212b">25% · 30/120</text>
+<rect x="619" y="157" width="72" height="31" rx="3" fill="#db964b" stroke="#ffffff"><title>Cyrilomet.gymnázium a SOŠ pedagog. Brno, ≥50: 30/94 (31.9%)</title></rect>
+<text class="cell" x="655.0" y="177" text-anchor="middle" fill="#17212b">32% · 30/94</text>
+<rect x="695" y="157" width="72" height="31" rx="3" fill="#e8b554" stroke="#ffffff"><title>Cyrilomet.gymnázium a SOŠ pedagog. Brno, ≥55: 30/71 (42.3%)</title></rect>
+<text class="cell" x="731.0" y="177" text-anchor="middle" fill="#17212b">42% · 30/71</text>
+<rect x="771" y="157" width="72" height="31" rx="3" fill="#f2cd5b" stroke="#ffffff"><title>Cyrilomet.gymnázium a SOŠ pedagog. Brno, ≥60: 29/58 (50.0%)</title></rect>
+<text class="cell" x="807.0" y="177" text-anchor="middle" fill="#17212b">50% · 29/58</text>
+<rect x="847" y="157" width="72" height="31" rx="3" fill="#94aa5b" stroke="#ffffff"><title>Cyrilomet.gymnázium a SOŠ pedagog. Brno, ≥65: 26/35 (74.3%)</title></rect>
+<text class="cell" x="883.0" y="177" text-anchor="middle" fill="#ffffff">74% · 26/35</text>
+<rect x="923" y="157" width="72" height="31" rx="3" fill="#53915b" stroke="#ffffff"><title>Cyrilomet.gymnázium a SOŠ pedagog. Brno, ≥70: 20/22 (90.9%)</title></rect>
+<text class="cell" x="959.0" y="177" text-anchor="middle" fill="#ffffff">91% · 20/22</text>
+<rect x="999" y="157" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>Cyrilomet.gymnázium a SOŠ pedagog. Brno, ≥75: 14/14 (100.0%)</title></rect>
+<text class="cell" x="1035.0" y="177" text-anchor="middle" fill="#ffffff">100% · 14/14</text>
+<rect x="1075" y="157" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>Cyrilomet.gymnázium a SOŠ pedagog. Brno, ≥80: 9/9 (100.0%)</title></rect>
+<text class="cell" x="1111.0" y="177" text-anchor="middle" fill="#ffffff">100% · 9/9</text>
+<rect x="1151" y="157" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>Cyrilomet.gymnázium a SOŠ pedagog. Brno, ≥85: 3/3 (100.0%)</title></rect>
+<text class="cell" x="1187.0" y="177" text-anchor="middle" fill="#ffffff">100% · 3/3</text>
+<rect x="1227" y="157" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>Cyrilomet.gymnázium a SOŠ pedagog. Brno, ≥90: 1/1 (100.0%)</title></rect>
+<text class="cell" x="1263.0" y="177" text-anchor="middle" fill="#ffffff">100% · 1/1</text>
+<text class="row" x="310" y="212" text-anchor="end">Biskupské gymnázium a mateřská škola</text>
+<text class="threshold" x="455" y="212" text-anchor="end">≈69.4</text>
+<rect x="467" y="192" width="72" height="31" rx="3" fill="#c8683f" stroke="#ffffff"><title>Biskupské gymnázium a mateřská škola, ≥0: 60/353 (17.0%)</title></rect>
+<text class="cell" x="503.0" y="212" text-anchor="middle" fill="#17212b">17% · 60/353</text>
+<rect x="543" y="192" width="72" height="31" rx="3" fill="#d58948" stroke="#ffffff"><title>Biskupské gymnázium a mateřská škola, ≥45: 60/217 (27.6%)</title></rect>
+<text class="cell" x="579.0" y="212" text-anchor="middle" fill="#17212b">28% · 60/217</text>
+<rect x="619" y="192" width="72" height="31" rx="3" fill="#de9c4d" stroke="#ffffff"><title>Biskupské gymnázium a mateřská škola, ≥50: 60/176 (34.1%)</title></rect>
+<text class="cell" x="655.0" y="212" text-anchor="middle" fill="#17212b">34% · 60/176</text>
+<rect x="695" y="192" width="72" height="31" rx="3" fill="#e9b755" stroke="#ffffff"><title>Biskupské gymnázium a mateřská škola, ≥55: 60/140 (42.9%)</title></rect>
+<text class="cell" x="731.0" y="212" text-anchor="middle" fill="#17212b">43% · 60/140</text>
+<rect x="771" y="192" width="72" height="31" rx="3" fill="#f0cc5b" stroke="#ffffff"><title>Biskupské gymnázium a mateřská škola, ≥60: 60/119 (50.4%)</title></rect>
+<text class="cell" x="807.0" y="212" text-anchor="middle" fill="#17212b">50% · 60/119</text>
+<rect x="847" y="192" width="72" height="31" rx="3" fill="#93a95b" stroke="#ffffff"><title>Biskupské gymnázium a mateřská škola, ≥65: 58/78 (74.4%)</title></rect>
+<text class="cell" x="883.0" y="212" text-anchor="middle" fill="#ffffff">74% · 58/78</text>
+<rect x="923" y="192" width="72" height="31" rx="3" fill="#4e8f5b" stroke="#ffffff"><title>Biskupské gymnázium a mateřská škola, ≥70: 47/51 (92.2%)</title></rect>
+<text class="cell" x="959.0" y="212" text-anchor="middle" fill="#ffffff">92% · 47/51</text>
+<rect x="999" y="192" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>Biskupské gymnázium a mateřská škola, ≥75: 29/29 (100.0%)</title></rect>
+<text class="cell" x="1035.0" y="212" text-anchor="middle" fill="#ffffff">100% · 29/29</text>
+<rect x="1075" y="192" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>Biskupské gymnázium a mateřská škola, ≥80: 12/12 (100.0%)</title></rect>
+<text class="cell" x="1111.0" y="212" text-anchor="middle" fill="#ffffff">100% · 12/12</text>
+<rect x="1151" y="192" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>Biskupské gymnázium a mateřská škola, ≥85: 7/7 (100.0%)</title></rect>
+<text class="cell" x="1187.0" y="212" text-anchor="middle" fill="#ffffff">100% · 7/7</text>
+<rect x="1227" y="192" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>Biskupské gymnázium a mateřská škola, ≥90: 3/3 (100.0%)</title></rect>
+<text class="cell" x="1263.0" y="212" text-anchor="middle" fill="#ffffff">100% · 3/3</text>
+<text class="row" x="310" y="247" text-anchor="end">Gymnázium třída Kapitána Jaroše — Math</text>
+<text class="threshold" x="455" y="247" text-anchor="end">≈69.0</text>
+<rect x="467" y="227" width="72" height="31" rx="3" fill="#c5613d" stroke="#ffffff"><title>Gymnázium třída Kapitána Jaroše — Math, ≥0: 30/204 (14.7%)</title></rect>
+<text class="cell" x="503.0" y="247" text-anchor="middle" fill="#17212b">15% · 30/204</text>
+<rect x="543" y="227" width="72" height="31" rx="3" fill="#d48547" stroke="#ffffff"><title>Gymnázium třída Kapitána Jaroše — Math, ≥45: 30/114 (26.3%)</title></rect>
+<text class="cell" x="579.0" y="247" text-anchor="middle" fill="#17212b">26% · 30/114</text>
+<rect x="619" y="227" width="72" height="31" rx="3" fill="#da944b" stroke="#ffffff"><title>Gymnázium třída Kapitána Jaroše — Math, ≥50: 30/96 (31.2%)</title></rect>
+<text class="cell" x="655.0" y="247" text-anchor="middle" fill="#17212b">31% · 30/96</text>
+<rect x="695" y="227" width="72" height="31" rx="3" fill="#e3a851" stroke="#ffffff"><title>Gymnázium třída Kapitána Jaroše — Math, ≥55: 30/79 (38.0%)</title></rect>
+<text class="cell" x="731.0" y="247" text-anchor="middle" fill="#17212b">38% · 30/79</text>
+<rect x="771" y="227" width="72" height="31" rx="3" fill="#efc659" stroke="#ffffff"><title>Gymnázium třída Kapitána Jaroše — Math, ≥60: 30/63 (47.6%)</title></rect>
+<text class="cell" x="807.0" y="247" text-anchor="middle" fill="#17212b">48% · 30/63</text>
+<rect x="847" y="227" width="72" height="31" rx="3" fill="#8aa65b" stroke="#ffffff"><title>Gymnázium třída Kapitána Jaroše — Math, ≥65: 30/39 (76.9%)</title></rect>
+<text class="cell" x="883.0" y="247" text-anchor="middle" fill="#ffffff">77% · 30/39</text>
+<rect x="923" y="227" width="72" height="31" rx="3" fill="#4b8e5b" stroke="#ffffff"><title>Gymnázium třída Kapitána Jaroše — Math, ≥70: 27/29 (93.1%)</title></rect>
+<text class="cell" x="959.0" y="247" text-anchor="middle" fill="#ffffff">93% · 27/29</text>
+<rect x="999" y="227" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>Gymnázium třída Kapitána Jaroše — Math, ≥75: 22/22 (100.0%)</title></rect>
+<text class="cell" x="1035.0" y="247" text-anchor="middle" fill="#ffffff">100% · 22/22</text>
+<rect x="1075" y="227" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>Gymnázium třída Kapitána Jaroše — Math, ≥80: 10/10 (100.0%)</title></rect>
+<text class="cell" x="1111.0" y="247" text-anchor="middle" fill="#ffffff">100% · 10/10</text>
+<rect x="1151" y="227" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>Gymnázium třída Kapitána Jaroše — Math, ≥85: 3/3 (100.0%)</title></rect>
+<text class="cell" x="1187.0" y="247" text-anchor="middle" fill="#ffffff">100% · 3/3</text>
+<rect x="1227" y="227" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>Gymnázium třída Kapitána Jaroše — Math, ≥90: 2/2 (100.0%)</title></rect>
+<text class="cell" x="1263.0" y="247" text-anchor="middle" fill="#ffffff">100% · 2/2</text>
+<text class="row" x="310" y="282" text-anchor="end">Gymnázium Brno-Bystrc</text>
+<text class="threshold" x="455" y="282" text-anchor="end">≈68.3</text>
+<rect x="467" y="262" width="72" height="31" rx="3" fill="#be5238" stroke="#ffffff"><title>Gymnázium Brno-Bystrc, ≥0: 29/299 (9.7%)</title></rect>
+<text class="cell" x="503.0" y="282" text-anchor="middle" fill="#17212b">10% · 29/299</text>
+<rect x="543" y="262" width="72" height="31" rx="3" fill="#c96c40" stroke="#ffffff"><title>Gymnázium Brno-Bystrc, ≥45: 29/158 (18.4%)</title></rect>
+<text class="cell" x="579.0" y="282" text-anchor="middle" fill="#17212b">18% · 29/158</text>
+<rect x="619" y="262" width="72" height="31" rx="3" fill="#cf7943" stroke="#ffffff"><title>Gymnázium Brno-Bystrc, ≥50: 29/129 (22.5%)</title></rect>
+<text class="cell" x="655.0" y="282" text-anchor="middle" fill="#17212b">22% · 29/129</text>
+<rect x="695" y="262" width="72" height="31" rx="3" fill="#d9914a" stroke="#ffffff"><title>Gymnázium Brno-Bystrc, ≥55: 29/95 (30.5%)</title></rect>
+<text class="cell" x="731.0" y="282" text-anchor="middle" fill="#17212b">31% · 29/95</text>
+<rect x="771" y="262" width="72" height="31" rx="3" fill="#e6af53" stroke="#ffffff"><title>Gymnázium Brno-Bystrc, ≥60: 29/72 (40.3%)</title></rect>
+<text class="cell" x="807.0" y="282" text-anchor="middle" fill="#17212b">40% · 29/72</text>
+<rect x="847" y="262" width="72" height="31" rx="3" fill="#a2af5b" stroke="#ffffff"><title>Gymnázium Brno-Bystrc, ≥65: 29/41 (70.7%)</title></rect>
+<text class="cell" x="883.0" y="282" text-anchor="middle" fill="#ffffff">71% · 29/41</text>
+<rect x="923" y="262" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>Gymnázium Brno-Bystrc, ≥70: 23/23 (100.0%)</title></rect>
+<text class="cell" x="959.0" y="282" text-anchor="middle" fill="#ffffff">100% · 23/23</text>
+<rect x="999" y="262" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>Gymnázium Brno-Bystrc, ≥75: 13/13 (100.0%)</title></rect>
+<text class="cell" x="1035.0" y="282" text-anchor="middle" fill="#ffffff">100% · 13/13</text>
+<rect x="1075" y="262" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>Gymnázium Brno-Bystrc, ≥80: 10/10 (100.0%)</title></rect>
+<text class="cell" x="1111.0" y="282" text-anchor="middle" fill="#ffffff">100% · 10/10</text>
+<rect x="1151" y="262" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>Gymnázium Brno-Bystrc, ≥85: 8/8 (100.0%)</title></rect>
+<text class="cell" x="1187.0" y="282" text-anchor="middle" fill="#ffffff">100% · 8/8</text>
+<rect x="1227" y="262" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>Gymnázium Brno-Bystrc, ≥90: 2/2 (100.0%)</title></rect>
+<text class="cell" x="1263.0" y="282" text-anchor="middle" fill="#ffffff">100% · 2/2</text>
+<text class="row" x="310" y="317" text-anchor="end">EKO GYMNÁZIUM o.p.s.</text>
+<text class="threshold" x="455" y="317" text-anchor="end">≈67.5</text>
+<rect x="467" y="297" width="72" height="31" rx="3" fill="#c35d3c" stroke="#ffffff"><title>EKO GYMNÁZIUM o.p.s., ≥0: 24/179 (13.4%)</title></rect>
+<text class="cell" x="503.0" y="317" text-anchor="middle" fill="#17212b">13% · 24/179</text>
+<rect x="543" y="297" width="72" height="31" rx="3" fill="#d8904a" stroke="#ffffff"><title>EKO GYMNÁZIUM o.p.s., ≥45: 24/80 (30.0%)</title></rect>
+<text class="cell" x="579.0" y="317" text-anchor="middle" fill="#17212b">30% · 24/80</text>
+<rect x="619" y="297" width="72" height="31" rx="3" fill="#e5ae52" stroke="#ffffff"><title>EKO GYMNÁZIUM o.p.s., ≥50: 24/60 (40.0%)</title></rect>
+<text class="cell" x="655.0" y="317" text-anchor="middle" fill="#17212b">40% · 24/60</text>
+<rect x="695" y="297" width="72" height="31" rx="3" fill="#f1ca5a" stroke="#ffffff"><title>EKO GYMNÁZIUM o.p.s., ≥55: 24/49 (49.0%)</title></rect>
+<text class="cell" x="731.0" y="317" text-anchor="middle" fill="#17212b">49% · 24/49</text>
+<rect x="771" y="297" width="72" height="31" rx="3" fill="#c5bc5b" stroke="#ffffff"><title>EKO GYMNÁZIUM o.p.s., ≥60: 24/39 (61.5%)</title></rect>
+<text class="cell" x="807.0" y="317" text-anchor="middle" fill="#17212b">62% · 24/39</text>
+<rect x="847" y="297" width="72" height="31" rx="3" fill="#7ea15b" stroke="#ffffff"><title>EKO GYMNÁZIUM o.p.s., ≥65: 20/25 (80.0%)</title></rect>
+<text class="cell" x="883.0" y="317" text-anchor="middle" fill="#ffffff">80% · 20/25</text>
+<rect x="923" y="297" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>EKO GYMNÁZIUM o.p.s., ≥70: 15/15 (100.0%)</title></rect>
+<text class="cell" x="959.0" y="317" text-anchor="middle" fill="#ffffff">100% · 15/15</text>
+<rect x="999" y="297" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>EKO GYMNÁZIUM o.p.s., ≥75: 9/9 (100.0%)</title></rect>
+<text class="cell" x="1035.0" y="317" text-anchor="middle" fill="#ffffff">100% · 9/9</text>
+<rect x="1075" y="297" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>EKO GYMNÁZIUM o.p.s., ≥80: 4/4 (100.0%)</title></rect>
+<text class="cell" x="1111.0" y="317" text-anchor="middle" fill="#ffffff">100% · 4/4</text>
+<rect x="1151" y="297" width="72" height="31" rx="3" fill="#f4f6f8" stroke="#d5dbe0"/>
+<rect x="1227" y="297" width="72" height="31" rx="3" fill="#f4f6f8" stroke="#d5dbe0"/>
+<text class="row" x="310" y="352" text-anchor="end">Gymnázium třída Kapitána Jaroše — General</text>
+<text class="threshold" x="455" y="352" text-anchor="end">≈66.7</text>
+<rect x="467" y="332" width="72" height="31" rx="3" fill="#bd4e37" stroke="#ffffff"><title>Gymnázium třída Kapitána Jaroše — General, ≥0: 30/357 (8.4%)</title></rect>
+<text class="cell" x="503.0" y="352" text-anchor="middle" fill="#17212b">8% · 30/357</text>
+<rect x="543" y="332" width="72" height="31" rx="3" fill="#c8683f" stroke="#ffffff"><title>Gymnázium třída Kapitána Jaroše — General, ≥45: 30/176 (17.0%)</title></rect>
+<text class="cell" x="579.0" y="352" text-anchor="middle" fill="#17212b">17% · 30/176</text>
+<rect x="619" y="332" width="72" height="31" rx="3" fill="#cd7442" stroke="#ffffff"><title>Gymnázium třída Kapitána Jaroše — General, ≥50: 30/143 (21.0%)</title></rect>
+<text class="cell" x="655.0" y="352" text-anchor="middle" fill="#17212b">21% · 30/143</text>
+<rect x="695" y="332" width="72" height="31" rx="3" fill="#d9924a" stroke="#ffffff"><title>Gymnázium třída Kapitána Jaroše — General, ≥55: 30/98 (30.6%)</title></rect>
+<text class="cell" x="731.0" y="352" text-anchor="middle" fill="#17212b">31% · 30/98</text>
+<rect x="771" y="332" width="72" height="31" rx="3" fill="#ecbf57" stroke="#ffffff"><title>Gymnázium třída Kapitána Jaroše — General, ≥60: 30/66 (45.5%)</title></rect>
+<text class="cell" x="807.0" y="352" text-anchor="middle" fill="#17212b">45% · 30/66</text>
+<rect x="847" y="332" width="72" height="31" rx="3" fill="#6b9a5b" stroke="#ffffff"><title>Gymnázium třída Kapitána Jaroše — General, ≥65: 28/33 (84.8%)</title></rect>
+<text class="cell" x="883.0" y="352" text-anchor="middle" fill="#ffffff">85% · 28/33</text>
+<rect x="923" y="332" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>Gymnázium třída Kapitána Jaroše — General, ≥70: 19/19 (100.0%)</title></rect>
+<text class="cell" x="959.0" y="352" text-anchor="middle" fill="#ffffff">100% · 19/19</text>
+<rect x="999" y="332" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>Gymnázium třída Kapitána Jaroše — General, ≥75: 9/9 (100.0%)</title></rect>
+<text class="cell" x="1035.0" y="352" text-anchor="middle" fill="#ffffff">100% · 9/9</text>
+<rect x="1075" y="332" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>Gymnázium třída Kapitána Jaroše — General, ≥80: 3/3 (100.0%)</title></rect>
+<text class="cell" x="1111.0" y="352" text-anchor="middle" fill="#ffffff">100% · 3/3</text>
+<rect x="1151" y="332" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>Gymnázium třída Kapitána Jaroše — General, ≥85: 1/1 (100.0%)</title></rect>
+<text class="cell" x="1187.0" y="352" text-anchor="middle" fill="#ffffff">100% · 1/1</text>
+<rect x="1227" y="332" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>Gymnázium třída Kapitána Jaroše — General, ≥90: 1/1 (100.0%)</title></rect>
+<text class="cell" x="1263.0" y="352" text-anchor="middle" fill="#ffffff">100% · 1/1</text>
+<text class="row" x="310" y="387" text-anchor="end">Gymnázium Brno-Řečkovice</text>
+<text class="threshold" x="455" y="387" text-anchor="end">≈65.4</text>
+<rect x="467" y="367" width="72" height="31" rx="3" fill="#c6653e" stroke="#ffffff"><title>Gymnázium Brno-Řečkovice, ≥0: 60/378 (15.9%)</title></rect>
+<text class="cell" x="503.0" y="387" text-anchor="middle" fill="#17212b">16% · 60/378</text>
+<rect x="543" y="367" width="72" height="31" rx="3" fill="#da954b" stroke="#ffffff"><title>Gymnázium Brno-Řečkovice, ≥45: 60/190 (31.6%)</title></rect>
+<text class="cell" x="579.0" y="387" text-anchor="middle" fill="#17212b">32% · 60/190</text>
+<rect x="619" y="367" width="72" height="31" rx="3" fill="#e4aa51" stroke="#ffffff"><title>Gymnázium Brno-Řečkovice, ≥50: 60/155 (38.7%)</title></rect>
+<text class="cell" x="655.0" y="387" text-anchor="middle" fill="#17212b">39% · 60/155</text>
+<rect x="695" y="367" width="72" height="31" rx="3" fill="#edcb5b" stroke="#ffffff"><title>Gymnázium Brno-Řečkovice, ≥55: 60/117 (51.3%)</title></rect>
+<text class="cell" x="731.0" y="387" text-anchor="middle" fill="#17212b">51% · 60/117</text>
+<rect x="771" y="367" width="72" height="31" rx="3" fill="#b0b45b" stroke="#ffffff"><title>Gymnázium Brno-Řečkovice, ≥60: 59/88 (67.0%)</title></rect>
+<text class="cell" x="807.0" y="387" text-anchor="middle" fill="#ffffff">67% · 59/88</text>
+<rect x="847" y="367" width="72" height="31" rx="3" fill="#5a945b" stroke="#ffffff"><title>Gymnázium Brno-Řečkovice, ≥65: 50/56 (89.3%)</title></rect>
+<text class="cell" x="883.0" y="387" text-anchor="middle" fill="#ffffff">89% · 50/56</text>
+<rect x="923" y="367" width="72" height="31" rx="3" fill="#3a885b" stroke="#ffffff"><title>Gymnázium Brno-Řečkovice, ≥70: 37/38 (97.4%)</title></rect>
+<text class="cell" x="959.0" y="387" text-anchor="middle" fill="#ffffff">97% · 37/38</text>
+<rect x="999" y="367" width="72" height="31" rx="3" fill="#428b5b" stroke="#ffffff"><title>Gymnázium Brno-Řečkovice, ≥75: 21/22 (95.5%)</title></rect>
+<text class="cell" x="1035.0" y="387" text-anchor="middle" fill="#ffffff">95% · 21/22</text>
+<rect x="1075" y="367" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>Gymnázium Brno-Řečkovice, ≥80: 13/13 (100.0%)</title></rect>
+<text class="cell" x="1111.0" y="387" text-anchor="middle" fill="#ffffff">100% · 13/13</text>
+<rect x="1151" y="367" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>Gymnázium Brno-Řečkovice, ≥85: 7/7 (100.0%)</title></rect>
+<text class="cell" x="1187.0" y="387" text-anchor="middle" fill="#ffffff">100% · 7/7</text>
+<rect x="1227" y="367" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>Gymnázium Brno-Řečkovice, ≥90: 5/5 (100.0%)</title></rect>
+<text class="cell" x="1263.0" y="387" text-anchor="middle" fill="#ffffff">100% · 5/5</text>
+<text class="row" x="310" y="422" text-anchor="end">Moravské gymnázium Brno s.r.o.</text>
+<text class="threshold" x="455" y="422" text-anchor="end">≈60.8</text>
+<rect x="467" y="402" width="72" height="31" rx="3" fill="#c35c3b" stroke="#ffffff"><title>Moravské gymnázium Brno s.r.o., ≥0: 24/184 (13.0%)</title></rect>
+<text class="cell" x="503.0" y="422" text-anchor="middle" fill="#17212b">13% · 24/184</text>
+<rect x="543" y="402" width="72" height="31" rx="3" fill="#da954b" stroke="#ffffff"><title>Moravské gymnázium Brno s.r.o., ≥45: 24/76 (31.6%)</title></rect>
+<text class="cell" x="579.0" y="422" text-anchor="middle" fill="#17212b">32% · 24/76</text>
+<rect x="619" y="402" width="72" height="31" rx="3" fill="#eec458" stroke="#ffffff"><title>Moravské gymnázium Brno s.r.o., ≥50: 24/51 (47.1%)</title></rect>
+<text class="cell" x="655.0" y="422" text-anchor="middle" fill="#17212b">47% · 24/51</text>
+<rect x="695" y="402" width="72" height="31" rx="3" fill="#67995b" stroke="#ffffff"><title>Moravské gymnázium Brno s.r.o., ≥55: 24/28 (85.7%)</title></rect>
+<text class="cell" x="731.0" y="422" text-anchor="middle" fill="#ffffff">86% · 24/28</text>
+<rect x="771" y="402" width="72" height="31" rx="3" fill="#5e955b" stroke="#ffffff"><title>Moravské gymnázium Brno s.r.o., ≥60: 15/17 (88.2%)</title></rect>
+<text class="cell" x="807.0" y="422" text-anchor="middle" fill="#ffffff">88% · 15/17</text>
+<rect x="847" y="402" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>Moravské gymnázium Brno s.r.o., ≥65: 5/5 (100.0%)</title></rect>
+<text class="cell" x="883.0" y="422" text-anchor="middle" fill="#ffffff">100% · 5/5</text>
+<rect x="923" y="402" width="72" height="31" rx="3" fill="#f4f6f8" stroke="#d5dbe0"/>
+<rect x="999" y="402" width="72" height="31" rx="3" fill="#f4f6f8" stroke="#d5dbe0"/>
+<rect x="1075" y="402" width="72" height="31" rx="3" fill="#f4f6f8" stroke="#d5dbe0"/>
+<rect x="1151" y="402" width="72" height="31" rx="3" fill="#f4f6f8" stroke="#d5dbe0"/>
+<rect x="1227" y="402" width="72" height="31" rx="3" fill="#f4f6f8" stroke="#d5dbe0"/>
+<text class="row" x="310" y="457" text-anchor="end">AKADEMIA Gy, ZŠ a MŠ, s.r.o.</text>
+<text class="threshold" x="455" y="457" text-anchor="end">≈56.2</text>
+<rect x="467" y="437" width="72" height="31" rx="3" fill="#d27f45" stroke="#ffffff"><title>AKADEMIA Gy, ZŠ a MŠ, s.r.o., ≥0: 17/69 (24.6%)</title></rect>
+<text class="cell" x="503.0" y="457" text-anchor="middle" fill="#17212b">25% · 17/69</text>
+<rect x="543" y="437" width="72" height="31" rx="3" fill="#e6c85b" stroke="#ffffff"><title>AKADEMIA Gy, ZŠ a MŠ, s.r.o., ≥45: 17/32 (53.1%)</title></rect>
+<text class="cell" x="579.0" y="457" text-anchor="middle" fill="#17212b">53% · 17/32</text>
+<rect x="619" y="437" width="72" height="31" rx="3" fill="#95aa5b" stroke="#ffffff"><title>AKADEMIA Gy, ZŠ a MŠ, s.r.o., ≥50: 17/23 (73.9%)</title></rect>
+<text class="cell" x="655.0" y="457" text-anchor="middle" fill="#ffffff">74% · 17/23</text>
+<rect x="695" y="437" width="72" height="31" rx="3" fill="#64975b" stroke="#ffffff"><title>AKADEMIA Gy, ZŠ a MŠ, s.r.o., ≥55: 13/15 (86.7%)</title></rect>
+<text class="cell" x="731.0" y="457" text-anchor="middle" fill="#ffffff">87% · 13/15</text>
+<rect x="771" y="437" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>AKADEMIA Gy, ZŠ a MŠ, s.r.o., ≥60: 2/2 (100.0%)</title></rect>
+<text class="cell" x="807.0" y="457" text-anchor="middle" fill="#ffffff">100% · 2/2</text>
+<rect x="847" y="437" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>AKADEMIA Gy, ZŠ a MŠ, s.r.o., ≥65: 2/2 (100.0%)</title></rect>
+<text class="cell" x="883.0" y="457" text-anchor="middle" fill="#ffffff">100% · 2/2</text>
+<rect x="923" y="437" width="72" height="31" rx="3" fill="#f4f6f8" stroke="#d5dbe0"/>
+<rect x="999" y="437" width="72" height="31" rx="3" fill="#f4f6f8" stroke="#d5dbe0"/>
+<rect x="1075" y="437" width="72" height="31" rx="3" fill="#f4f6f8" stroke="#d5dbe0"/>
+<rect x="1151" y="437" width="72" height="31" rx="3" fill="#f4f6f8" stroke="#d5dbe0"/>
+<rect x="1227" y="437" width="72" height="31" rx="3" fill="#f4f6f8" stroke="#d5dbe0"/>
+<text class="row" x="310" y="492" text-anchor="end">Gymnázium P.Křížk. s uměl.profil.,s.r.o.</text>
+<text class="threshold" x="455" y="492" text-anchor="end">≈52.6</text>
+<rect x="467" y="472" width="72" height="31" rx="3" fill="#dd9a4d" stroke="#ffffff"><title>Gymnázium P.Křížk. s uměl.profil.,s.r.o., ≥0: 25/75 (33.3%)</title></rect>
+<text class="cell" x="503.0" y="492" text-anchor="middle" fill="#17212b">33% · 25/75</text>
+<rect x="543" y="472" width="72" height="31" rx="3" fill="#6e9b5b" stroke="#ffffff"><title>Gymnázium P.Křížk. s uměl.profil.,s.r.o., ≥45: 21/25 (84.0%)</title></rect>
+<text class="cell" x="579.0" y="492" text-anchor="middle" fill="#ffffff">84% · 21/25</text>
+<rect x="619" y="472" width="72" height="31" rx="3" fill="#5e955b" stroke="#ffffff"><title>Gymnázium P.Křížk. s uměl.profil.,s.r.o., ≥50: 15/17 (88.2%)</title></rect>
+<text class="cell" x="655.0" y="492" text-anchor="middle" fill="#ffffff">88% · 15/17</text>
+<rect x="695" y="472" width="72" height="31" rx="3" fill="#50905b" stroke="#ffffff"><title>Gymnázium P.Křížk. s uměl.profil.,s.r.o., ≥55: 11/12 (91.7%)</title></rect>
+<text class="cell" x="731.0" y="492" text-anchor="middle" fill="#ffffff">92% · 11/12</text>
+<rect x="771" y="472" width="72" height="31" rx="3" fill="#5b945b" stroke="#ffffff"><title>Gymnázium P.Křížk. s uměl.profil.,s.r.o., ≥60: 8/9 (88.9%)</title></rect>
+<text class="cell" x="807.0" y="492" text-anchor="middle" fill="#ffffff">89% · 8/9</text>
+<rect x="847" y="472" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>Gymnázium P.Křížk. s uměl.profil.,s.r.o., ≥65: 4/4 (100.0%)</title></rect>
+<text class="cell" x="883.0" y="492" text-anchor="middle" fill="#ffffff">100% · 4/4</text>
+<rect x="923" y="472" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>Gymnázium P.Křížk. s uměl.profil.,s.r.o., ≥70: 2/2 (100.0%)</title></rect>
+<text class="cell" x="959.0" y="492" text-anchor="middle" fill="#ffffff">100% · 2/2</text>
+<rect x="999" y="472" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>Gymnázium P.Křížk. s uměl.profil.,s.r.o., ≥75: 2/2 (100.0%)</title></rect>
+<text class="cell" x="1035.0" y="492" text-anchor="middle" fill="#ffffff">100% · 2/2</text>
+<rect x="1075" y="472" width="72" height="31" rx="3" fill="#f4f6f8" stroke="#d5dbe0"/>
+<rect x="1151" y="472" width="72" height="31" rx="3" fill="#f4f6f8" stroke="#d5dbe0"/>
+<rect x="1227" y="472" width="72" height="31" rx="3" fill="#f4f6f8" stroke="#d5dbe0"/>
+<text class="row" x="310" y="527" text-anchor="end">PORG Brno</text>
+<text class="threshold" x="455" y="527" text-anchor="end">≈50.6</text>
+<rect x="467" y="507" width="72" height="31" rx="3" fill="#e9b955" stroke="#ffffff"><title>PORG Brno, ≥0: 26/60 (43.3%)</title></rect>
+<text class="cell" x="503.0" y="527" text-anchor="middle" fill="#17212b">43% · 26/60</text>
+<rect x="543" y="507" width="72" height="31" rx="3" fill="#9fae5b" stroke="#ffffff"><title>PORG Brno, ≥45: 25/35 (71.4%)</title></rect>
+<text class="cell" x="579.0" y="527" text-anchor="middle" fill="#ffffff">71% · 25/35</text>
+<rect x="619" y="507" width="72" height="31" rx="3" fill="#5a945b" stroke="#ffffff"><title>PORG Brno, ≥50: 25/28 (89.3%)</title></rect>
+<text class="cell" x="655.0" y="527" text-anchor="middle" fill="#ffffff">89% · 25/28</text>
+<rect x="695" y="507" width="72" height="31" rx="3" fill="#418a5b" stroke="#ffffff"><title>PORG Brno, ≥55: 22/23 (95.7%)</title></rect>
+<text class="cell" x="731.0" y="527" text-anchor="middle" fill="#ffffff">96% · 22/23</text>
+<rect x="771" y="507" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>PORG Brno, ≥60: 14/14 (100.0%)</title></rect>
+<text class="cell" x="807.0" y="527" text-anchor="middle" fill="#ffffff">100% · 14/14</text>
+<rect x="847" y="507" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>PORG Brno, ≥65: 6/6 (100.0%)</title></rect>
+<text class="cell" x="883.0" y="527" text-anchor="middle" fill="#ffffff">100% · 6/6</text>
+<rect x="923" y="507" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>PORG Brno, ≥70: 3/3 (100.0%)</title></rect>
+<text class="cell" x="959.0" y="527" text-anchor="middle" fill="#ffffff">100% · 3/3</text>
+<rect x="999" y="507" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>PORG Brno, ≥75: 2/2 (100.0%)</title></rect>
+<text class="cell" x="1035.0" y="527" text-anchor="middle" fill="#ffffff">100% · 2/2</text>
+<rect x="1075" y="507" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>PORG Brno, ≥80: 2/2 (100.0%)</title></rect>
+<text class="cell" x="1111.0" y="527" text-anchor="middle" fill="#ffffff">100% · 2/2</text>
+<rect x="1151" y="507" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>PORG Brno, ≥85: 2/2 (100.0%)</title></rect>
+<text class="cell" x="1187.0" y="527" text-anchor="middle" fill="#ffffff">100% · 2/2</text>
+<rect x="1227" y="507" width="72" height="31" rx="3" fill="#30845b" stroke="#ffffff"><title>PORG Brno, ≥90: 2/2 (100.0%)</title></rect>
+<text class="cell" x="1263.0" y="527" text-anchor="middle" fill="#ffffff">100% · 2/2</text>
+<text class="note" x="22" y="568">Color: 0% (red) → 50% (gold) → 100% (green)</text>
+<text class="note" x="22" y="588">Wilson 95% bounds are included in admission_thresholds.csv.</text>
+</svg>

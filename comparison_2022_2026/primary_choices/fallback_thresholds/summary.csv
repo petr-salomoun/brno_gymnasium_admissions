@@ -1,0 +1,5 @@
+year,applicants,unassigned,comparable_2,comparable_3,uphill_2,uphill_3,reached_2,reached_3,assigned_uphill_2,assigned_uphill_3,failed_2,failed_3,below_both_2,below_both_3,exposed_any,failed_any,below_both_any,uphill_unassigned,below_both_unassigned,alternative_score_fit,vacancy_matches
+2024,1233,862,1017,754,460,318,332,221,1,0,331,221,316,218,674,477,460,459,444,109,3
+2025,1222,831,992,751,376,258,283,176,1,1,282,175,271,168,559,405,390,395,381,94,2
+2026,1199,799,946,696,393,294,293,203,2,2,291,201,284,193,613,442,431,429,418,121,0
+2024–2026,3654,2492,2955,2201,1229,870,908,600,4,3,904,597,871,579,1846,1324,1281,1283,1243,324,5
